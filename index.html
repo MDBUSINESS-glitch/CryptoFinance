@@ -3,260 +3,394 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Loja — ISCAM</title>
-<meta name="description" content="Loja oficial do ISCAM: vestuário, acessórios, campus, papelaria e identidade. Encomende online, pague com referência e levante perto de si.">
+<title>ISCAM — Instituto Superior de Contabilidade e Auditoria de Moçambique</title>
+<meta name="description" content="ISCAM 20 anos. Site institucional e loja oficial: encomende online, pague com referência e levante perto de si.">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--w:#741817;--w2:#8c1727;--wd:#5a1013;--g:#b99a4b;--gl:#e3c77b;--ink:#24191a;--mu:#746b6b;--ln:#ececf0;--bg:#f6f6f8;--ok:#28764c}
+:root{--w:#741817;--w2:#8c1727;--wd:#4a0e10;--g:#b99a4b;--gl:#e3c77b;--ink:#24191a;--mu:#746b6b;--ln:#ececf0;--bg:#f6f3f1;--ok:#28764c}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:'Poppins',system-ui,Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
 button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}
-.bar{height:4px;background:var(--w)}
 header.site{position:sticky;top:0;z-index:60;background:#fff;border-bottom:3px solid var(--w);box-shadow:0 1px 3px #0001}
-.hi{max-width:1280px;margin:auto;padding:8px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand img{width:56px;height:56px;object-fit:contain}
-.brand b{font-size:13px;letter-spacing:.04em;line-height:1.25;color:var(--w);font-weight:800}
-nav.m{display:flex;gap:24px;align-items:center}nav.m a{font-size:13.5px;font-weight:600;text-decoration:none;color:#2b2b2b;padding:8px 2px;border-bottom:2px solid transparent}
-nav.m a:hover,nav.m a.on{color:var(--w);border-color:var(--w)}
+.hi{max-width:1280px;margin:auto;padding:6px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;cursor:pointer}.brand img{width:78px;height:68px;object-fit:contain}
+.brand b{font-size:12.5px;letter-spacing:.04em;line-height:1.3;color:var(--w);font-weight:800}.brand small{display:block;color:var(--g);font-size:10px;letter-spacing:.14em;font-weight:700}
+nav.m{display:flex;gap:22px;align-items:center}nav.m a{font-size:13.5px;font-weight:600;text-decoration:none;color:#2b2b2b;padding:8px 2px;border-bottom:2px solid transparent;cursor:pointer}
+nav.m a:hover,nav.m a.on{color:var(--w);border-color:var(--w)}nav.m a.shop{background:var(--w2);color:#fff;border-radius:999px;padding:9px 18px;border:0}nav.m a.shop.on,nav.m a.shop:hover{background:var(--wd);color:#fff}
 .ha{display:flex;gap:10px;align-items:center}
-.pill{border:1px solid var(--ln);background:#fff;border-radius:999px;padding:9px 15px;font-weight:600;font-size:13px;color:var(--w)}
-.pill:hover{border-color:var(--w)}.cnt{background:var(--w2);color:#fff;border-radius:99px;padding:1px 7px;font-size:11px;margin-left:5px}
+.pill{border:1px solid var(--ln);background:#fff;border-radius:999px;padding:9px 15px;font-weight:600;font-size:13px;color:var(--w)}.pill:hover{border-color:var(--w)}
+.cnt{background:var(--w2);color:#fff;border-radius:99px;padding:1px 7px;font-size:11px;margin-left:5px}
 .burger{display:none;border:0;background:none;font-size:26px;color:var(--w)}
-.hero{position:relative;color:#fff;background:radial-gradient(1200px 500px at 80% -10%,#a3202f 0,transparent 60%),linear-gradient(135deg,#3b0a0c,var(--w) 60%,#8c1727);overflow:hidden}
+.pg{display:none}.pg.on{display:block;animation:fi .35s}@keyframes fi{from{opacity:0;transform:translateY(8px)}}
+.hero{position:relative;color:#fff;background:radial-gradient(1200px 500px at 85% -10%,#a3202f 0,transparent 60%),linear-gradient(135deg,#3b0a0c,var(--w) 60%,#8c1727);overflow:hidden}
 .hero:after{content:"";position:absolute;right:-120px;top:-120px;width:460px;height:460px;border-radius:50%;border:60px solid #ffffff0d}
-.hin{position:relative;z-index:2;max-width:1280px;margin:auto;padding:64px 24px 72px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.crumb{font-size:13px;color:#ffffffb3;margin:0 0 16px}.crumb a{text-decoration:none}
-.eye{display:inline-flex;gap:10px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gl)}.eye:before{content:"";width:28px;height:2px;background:var(--gl)}
-.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.06;font-weight:800;letter-spacing:-.02em;margin:14px 0 16px}
-.hero p.s{font-size:16.5px;line-height:1.65;font-weight:300;color:#fff;opacity:.88;max-width:560px;margin:0 0 26px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--w2);background:var(--w2);color:#fff;border-radius:10px;padding:13px 22px;font-weight:700;font-size:13px;text-decoration:none;transition:.2s}
+.hin{position:relative;z-index:2;max-width:1280px;margin:auto;padding:56px 24px 64px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero.s .hin{padding:44px 24px 52px}
+.crumb{font-size:13px;color:#ffffffb3;margin:0 0 14px}
+.eye{display:inline-flex;gap:10px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gl)}.eye:before{content:"";width:28px;height:2px;background:currentColor}
+.hero h1{font-size:clamp(32px,4.8vw,54px);line-height:1.06;font-weight:800;letter-spacing:-.02em;margin:14px 0 16px}
+.hero p.s{font-size:16.5px;line-height:1.65;font-weight:300;opacity:.9;max-width:580px;margin:0 0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--w2);background:var(--w2);color:#fff;border-radius:10px;padding:13px 22px;font-weight:700;font-size:13px;text-decoration:none;transition:.2s;cursor:pointer}
 .btn:hover{background:var(--wd)}.btn.gold{background:var(--g);border-color:var(--g);color:#2a1a05}.btn.gold:hover{background:#cdae5c}
-.btn.ghost{background:transparent;border-color:#ffffff80}.btn.ghost:hover{background:#ffffff1f}.btn.out{background:#fff;color:#3a3a42;border-color:var(--ln)}.btn.out:hover{color:var(--w);border-color:var(--w)}
+.btn.ghost{background:transparent;border-color:#ffffff80}.btn.ghost:hover{background:#ffffff1f}.btn.out{background:#fff;color:#3a3a42;border-color:var(--ln)}.btn.out:hover{color:var(--w);border-color:var(--w)}.btn[disabled]{opacity:.45;pointer-events:none}
+.row{display:flex;gap:12px;flex-wrap:wrap}
 .chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.chip{display:flex;gap:12px;align-items:center;border:1px solid #ffffff38;border-radius:12px;padding:12px 16px;background:#ffffff12;backdrop-filter:blur(6px);text-decoration:none}
+.chip{display:flex;gap:12px;align-items:center;border:1px solid #ffffff38;border-radius:12px;padding:12px 16px;background:#ffffff12;backdrop-filter:blur(6px);cursor:pointer;color:#fff;text-decoration:none}
 .chip b{font-size:28px;font-weight:800;line-height:1}.chip span{font-size:13px;font-weight:600;line-height:1.25}
-.seal{background:#fff;border-radius:22px;padding:22px;box-shadow:0 30px 60px -20px #0006;transform:rotate(1.2deg)}.seal img{width:100%;display:block;max-height:300px;object-fit:contain}
-.tb{position:sticky;top:75px;z-index:40;background:#fffffff2;backdrop-filter:blur(10px);border-bottom:1px solid var(--ln);padding:12px 16px;display:flex;gap:8px;justify-content:center;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-.f{flex:none;border:1px solid var(--ln);background:#fff;border-radius:999px;padding:9px 18px;font-weight:600;font-size:13.5px;color:#3a3a42;transition:.2s}
-.f:hover{border-color:var(--w);color:var(--w)}.f.on{background:var(--w2);border-color:var(--w2);color:#fff;box-shadow:0 8px 18px -10px #8c1727cc}
-.sec{max-width:1228px;margin:auto;padding:64px 24px 40px;scroll-margin-top:130px}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.seal{background:#fff;border-radius:24px;padding:22px;box-shadow:0 30px 60px -20px #0006;transform:rotate(1.2deg)}.seal img{width:100%;display:block;max-height:340px;object-fit:contain}
+.sub{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:14px 16px;background:var(--bg);border-bottom:1px solid var(--ln)}
+.sub a{font-size:13px;font-weight:600;text-decoration:none;padding:8px 16px;border-radius:99px;background:#fff;border:1px solid var(--ln);cursor:pointer}.sub a:hover{color:var(--w);border-color:var(--w)}
+.tb{position:sticky;top:84px;z-index:40;background:#fffffff2;backdrop-filter:blur(10px);border-bottom:1px solid var(--ln);padding:12px 16px;display:flex;gap:8px;justify-content:center;overflow-x:auto;scrollbar-width:none}
+.f{flex:none;border:1px solid var(--ln);background:#fff;border-radius:999px;padding:9px 18px;font-weight:600;font-size:13.5px;color:#3a3a42;transition:.2s}.f:hover{border-color:var(--w);color:var(--w)}.f.on{background:var(--w2);border-color:var(--w2);color:#fff;box-shadow:0 8px 18px -10px #8c1727cc}
+.sec{max-width:1228px;margin:auto;padding:60px 24px 36px;scroll-margin-top:150px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
 .sh h2{font-size:clamp(26px,3.4vw,36px);font-weight:600;margin:6px 0 4px}.sh p{margin:0;color:var(--mu);font-size:14px}
-.ctl{display:flex;gap:10px;flex-wrap:wrap}.in{border:1px solid var(--ln);border-radius:999px;padding:11px 16px;min-width:230px;outline-color:var(--g);font-size:14px;background:#fff}
-select.in{border-radius:10px;min-width:0}
+.ctl{display:flex;gap:10px;flex-wrap:wrap}.in{border:1px solid var(--ln);border-radius:999px;padding:11px 16px;min-width:230px;outline-color:var(--g);font-size:14px;background:#fff}select.in{border-radius:10px;min-width:0}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
 .card{display:flex;flex-direction:column;border:1px solid var(--ln);border-radius:18px;overflow:hidden;background:#fff;transition:.2s}
 .card:hover{transform:translateY(-4px);border-color:#e2d3d6;box-shadow:0 28px 54px -34px #1e04086e}
-.vis{position:relative;aspect-ratio:1/1;background:linear-gradient(145deg,#f6f6f8,#efe9e7);display:flex;align-items:center;justify-content:center;overflow:hidden}
-.vis .em{font-size:84px;filter:drop-shadow(0 14px 12px #0003);transition:.4s}.card:hover .em{transform:scale(1.08) rotate(-3deg)}
-.vis .lg{position:absolute;left:12px;top:12px;width:42px;height:42px;background:#fff;border-radius:50%;padding:3px;box-shadow:0 4px 12px #0002}.vis .lg img{width:100%;height:100%;object-fit:contain}
+.vis{position:relative;aspect-ratio:1/1;background:linear-gradient(160deg,#f7f5f4,#ece6e3);display:flex;align-items:center;justify-content:center;padding:14px;cursor:pointer}
+.vis svg{width:100%;height:100%;filter:drop-shadow(0 14px 10px #0002);transition:.4s}.card:hover .vis svg{transform:scale(1.06) rotate(-2deg)}
 .vis .tag{position:absolute;right:12px;top:12px;font-size:9px;font-weight:800;letter-spacing:.08em;background:#fff;color:var(--w);border:1px solid #eadfdd;border-radius:99px;padding:5px 9px}
-.vis .tint{position:absolute;inset:auto 0 0 0;height:6px}
-.cb{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px}
+.cb{display:flex;flex-direction:column;flex:1;padding:16px 20px 20px}
 .cat{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--g)}
 .card h3{font-size:17px;font-weight:600;margin:6px 0 10px;line-height:1.3}
 .sw{display:flex;gap:7px;margin-bottom:8px}.sw i{width:18px;height:18px;border-radius:50%;border:1px solid #0002;display:block;cursor:pointer}.sw i.on{box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--w2)}
-.stk{font-size:11.5px;font-weight:600;color:var(--ok);margin:0 0 4px}
-.pr{margin:auto 0 14px;padding-top:6px;font-size:20px;font-weight:700;color:var(--w2)}
+.stk{font-size:11.5px;font-weight:600;color:var(--ok);margin:0 0 4px}.stk.q{color:#9a7a3a}
+.pr{margin:auto 0 14px;padding-top:6px;font-size:20px;font-weight:700;color:var(--w2)}.pr.q{font-size:15px;color:#7a6a5a}
 .cbt{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cbt .btn{padding:11px 8px;font-size:13px}
 .empty{grid-column:1/-1;text-align:center;color:var(--mu);padding:50px 0}
-.alt{background:var(--bg);padding:84px 24px}.alt>div{max-width:1180px;margin:auto}
+.alt{background:var(--bg);padding:80px 24px}.alt>div{max-width:1180px;margin:auto}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .st{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:28px 24px;box-shadow:0 18px 44px -34px #1e04085a}
-.st i{display:flex;width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#a3172a,#6d0e19);color:#fff;font-style:normal;font-weight:800;align-items:center;justify-content:center;margin-bottom:18px;box-shadow:0 10px 20px -10px #8b1220b3}
+.st i{display:flex;width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#a3172a,#6d0e19);color:#fff;font-style:normal;font-weight:800;align-items:center;justify-content:center;margin-bottom:18px}
 .st h3{margin:0 0 8px;font-size:17px;font-weight:600}.st p{margin:0;font-size:14px;line-height:1.65;color:#5a5a62}
-.pk{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}
-.pkl{display:flex;flex-direction:column;gap:10px;max-height:380px;overflow:auto;padding-right:6px}
-.pi{display:flex;gap:12px;background:#fff;border:1px solid var(--ln);border-radius:14px;padding:14px}
-.pi b{font-size:14px;display:block}.pi small{color:var(--mu);font-size:12px}.pi .t{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--w);background:#f8eef0;border-radius:99px;padding:4px 9px;height:fit-content;white-space:nowrap}
-.trk{background:linear-gradient(135deg,var(--w),var(--w2));color:#fff;border-radius:20px;padding:30px;max-width:1180px;margin:0 auto}
-.trk h2{margin:6px 0 8px}.trk p{margin:0 0 16px;opacity:.88;font-size:14px}.trk .row{display:flex;gap:10px;flex-wrap:wrap}.trk .in{flex:1;border-radius:10px}
-#tr{margin-top:18px}.pg{display:flex;gap:6px;margin:12px 0}.pg span{flex:1;height:6px;border-radius:9px;background:#ffffff40}.pg span.d{background:var(--gl)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.tile{border:1px solid var(--ln);border-radius:18px;padding:26px 22px;background:#fff;cursor:pointer;transition:.2s}.tile:hover{border-color:var(--w);transform:translateY(-3px)}.tile b{display:block;font-size:18px;margin:10px 0 6px;color:var(--w)}.tile p{margin:0;font-size:13.5px;color:var(--mu);line-height:1.6}.tile span{font-size:30px}
+.band{background:linear-gradient(135deg,#f8f2ed,#f1e6dc);border:1px solid #eee1d8;border-radius:22px;padding:26px;display:flex;gap:28px;align-items:center}.band img{width:190px;flex:none}.band h3{color:var(--w);margin:0 0 6px;font-size:22px}.band p{margin:0;color:#6e5c59;line-height:1.65;font-size:14px}
+.txt{max-width:820px;font-size:15px;line-height:1.8;color:#3a3235}.txt h3{color:var(--w);margin:28px 0 8px}
+.lst{display:grid;grid-template-columns:1fr 1fr;gap:14px}.li{border:1px solid var(--ln);border-radius:14px;padding:18px 20px;background:#fff}.li b{display:block;color:var(--w);margin-bottom:4px}.li small{color:var(--mu);line-height:1.55;font-size:13px}
+.note{font-size:11.5px;line-height:1.55;color:#7a5a1d;background:#fbf6e8;border:1px solid #eee1bd;border-radius:10px;padding:10px;margin:14px 0}
+.store{background:#1e0c0d;border-radius:22px;padding:14px;box-shadow:0 30px 60px -30px #0008}.store svg{width:100%;height:auto;display:block;border-radius:14px}
+.sinfo{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.sinfo div{border:1px solid var(--ln);border-radius:14px;padding:16px;font-size:13px;line-height:1.55;color:#5a5a62}.sinfo b{display:block;color:var(--w);margin-bottom:4px;font-size:14px}
+.pkl{display:flex;flex-direction:column;gap:10px}.pi{display:flex;gap:12px;background:#fff;border:1px solid var(--ln);border-radius:14px;padding:14px}.pi b{font-size:14px;display:block}.pi small{color:var(--mu);font-size:12px}.pi .t{margin-left:auto;font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--w);background:#f8eef0;border-radius:99px;padding:4px 9px;height:fit-content;white-space:nowrap}
+.trk{background:linear-gradient(135deg,var(--w),var(--w2));color:#fff;border-radius:20px;padding:30px}.trk h2{margin:6px 0 8px}.trk p{margin:0 0 16px;opacity:.88;font-size:14px}.trk .in{flex:1;border-radius:10px}
+#tr{margin-top:18px}.bar{display:flex;gap:6px;margin:12px 0}.bar span{flex:1;height:6px;border-radius:9px;background:#ffffff40}.bar span.d{background:var(--gl)}
 footer.ft{background:var(--w);color:#fff;margin-top:70px;border-top:24px solid #fff}
-.fi{max-width:1280px;margin:auto;padding:56px 24px 28px;display:grid;grid-template-columns:1.2fr .8fr .8fr 1.2fr;gap:40px}
-.fi p.q{border-left:3px solid var(--gl);padding-left:18px;font-size:18px;font-weight:500;line-height:1.5;margin:0}
-.fi h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gl);margin:0 0 16px}.fi a{display:block;color:#ffffffe6;text-decoration:none;font-size:14px;margin-bottom:10px}.fi a:hover{text-decoration:underline}
+.fi{max-width:1280px;margin:auto;padding:56px 24px 28px;display:grid;grid-template-columns:1.3fr .8fr .8fr 1.2fr;gap:40px}
+.fi img{width:150px;background:#fff;border-radius:14px;padding:8px;margin-bottom:14px}.fi p.q{border-left:3px solid var(--gl);padding-left:18px;font-size:17px;font-weight:500;line-height:1.5;margin:0}
+.fi h4{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gl);margin:0 0 16px}.fi a{display:block;color:#ffffffe6;text-decoration:none;font-size:14px;margin-bottom:10px;cursor:pointer}.fi a:hover{text-decoration:underline}
 .fb{background:#5a1013;text-align:center;padding:16px;font-size:12px;color:#ffffffcc}
 .mb{position:fixed;inset:0;background:#1c0b0bd9;display:none;align-items:center;justify-content:center;padding:16px;z-index:100}.mb.show{display:flex}
-.md{background:#fff;border-radius:20px;max-width:860px;width:100%;max-height:92vh;overflow:auto;position:relative}
-.mg{display:grid;grid-template-columns:1fr 1fr}.mv{background:linear-gradient(145deg,#f6f6f8,#efe9e7);display:flex;align-items:center;justify-content:center;font-size:140px;position:relative;min-height:340px}
-.mv .lg{position:absolute;left:16px;top:16px;width:56px;height:56px;background:#fff;border-radius:50%;padding:4px;box-shadow:0 4px 12px #0002}.mv .lg img{width:100%;height:100%;object-fit:contain}
+.md{background:#fff;border-radius:20px;max-width:880px;width:100%;max-height:92vh;overflow:auto;position:relative}
+.mg{display:grid;grid-template-columns:1fr 1fr}.mv{background:linear-gradient(160deg,#f7f5f4,#ece6e3);display:flex;align-items:center;justify-content:center;min-height:360px;padding:24px}.mv svg{width:100%;max-width:340px;filter:drop-shadow(0 18px 14px #0003)}
 .mc{padding:30px}.x{position:absolute;right:14px;top:12px;border:0;background:#fff;border-radius:50%;width:36px;height:36px;font-size:20px;z-index:2;box-shadow:0 2px 8px #0003}
-.fl{margin:14px 0}.fl label{display:block;font-size:12px;font-weight:600;margin-bottom:6px;color:#4a4044}.fl .in{width:100%;border-radius:10px}
+.fl{margin:12px 0}.fl label{display:block;font-size:12px;font-weight:600;margin-bottom:6px;color:#4a4044}.fl .in{width:100%;border-radius:10px}
 .sws{display:flex;gap:10px}.sws button{width:30px;height:30px;border-radius:50%;border:1px solid #0003}.sws button.on{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--w2)}
-.rel{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.rel button{border:1px solid var(--ln);background:#fff;border-radius:99px;padding:6px 12px;font-size:12px}
-.dr{position:fixed;top:0;right:0;bottom:0;width:min(460px,100%);background:#fff;z-index:110;transform:translateX(105%);transition:.3s;box-shadow:-20px 0 50px #0003;overflow:auto;padding:22px}
-.dr.open{transform:none}.dr h2{margin:0}.line{display:flex;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ln);padding:12px 0;font-size:13px}
-.line .qty{display:flex;gap:6px;align-items:center}.line .qty button{width:26px;height:26px;border-radius:50%;border:1px solid var(--ln);background:#fff}
+.rel{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.rel button{border:1px solid var(--ln);background:#fff;border-radius:99px;padding:6px 12px;font-size:12px}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(470px,100%);background:#fff;z-index:110;transform:translateX(105%);transition:.3s;box-shadow:-20px 0 50px #0003;overflow:auto;padding:22px}.dr.open{transform:none}
+.stp{display:flex;gap:6px;margin:16px 0}.stp b{flex:1;text-align:center;font-size:11px;font-weight:700;padding:8px 4px;border-radius:99px;background:var(--bg);color:#9a8f8b}.stp b.on{background:var(--w2);color:#fff}
+.line{display:flex;gap:12px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ln);padding:12px 0;font-size:13px}.line .qty{display:flex;gap:6px;align-items:center}.line .qty button{width:26px;height:26px;border-radius:50%;border:1px solid var(--ln);background:#fff}
 .tot{display:flex;justify-content:space-between;font-weight:700;font-size:18px;margin:16px 0;color:var(--w2)}
-.opt{display:grid;grid-template-columns:1fr 1fr;gap:8px}.opt label{display:flex;gap:8px;align-items:center;border:1px solid var(--ln);border-radius:10px;padding:10px;font-size:12.5px;cursor:pointer}.opt input{accent-color:var(--w2)}
-.note{font-size:11.5px;line-height:1.55;color:#7a5a1d;background:#fbf6e8;border:1px solid #eee1bd;border-radius:10px;padding:10px;margin:12px 0}
-.ref{background:linear-gradient(135deg,var(--w),var(--w2));color:#fff;border-radius:16px;padding:20px;margin:14px 0;text-align:center}.ref small{opacity:.8;letter-spacing:.14em;font-size:11px;text-transform:uppercase}.ref b{display:block;font-size:26px;letter-spacing:.08em;margin:6px 0}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:#24191a;color:#fff;padding:12px 20px;border-radius:12px;font-size:13px;z-index:200;transition:.3s}.toast.s{transform:translateX(-50%)}
-@media(max-width:1060px){.grid{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:1fr 1fr}.fi{grid-template-columns:1fr 1fr}}
-@media(max-width:860px){nav.m{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 24px;box-shadow:0 10px 20px #0002}nav.m.o{display:flex}.burger{display:block}.hin,.pk,.mg{grid-template-columns:1fr}.seal{display:none}.grid{grid-template-columns:1fr 1fr;gap:14px}.tb{justify-content:flex-start;top:70px}.mv{min-height:220px;font-size:100px}}
-@media(max-width:560px){.steps,.fi,.opt{grid-template-columns:1fr}.cbt{grid-template-columns:1fr}.brand b{font-size:11px}.vis .em{font-size:64px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+.opt{display:grid;grid-template-columns:1fr 1fr;gap:8px}.opt label{display:flex;gap:8px;align-items:center;border:1px solid var(--ln);border-radius:10px;padding:11px;font-size:13px;cursor:pointer}.opt input{accent-color:var(--w2)}
+.ref{background:linear-gradient(135deg,var(--w),var(--w2));color:#fff;border-radius:16px;padding:18px;margin:14px 0}.ref small{opacity:.8;letter-spacing:.12em;font-size:10.5px;text-transform:uppercase}.ref b{display:block;font-size:22px;letter-spacing:.06em;margin:2px 0 10px}
+.ref .cp{background:#ffffff26;border:0;color:#fff;border-radius:8px;padding:4px 10px;font-size:11px;margin-left:8px}
+ol.how{padding-left:18px;font-size:13px;line-height:1.7;color:#4a4044}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(140px);background:#24191a;color:#fff;padding:12px 20px;border-radius:12px;font-size:13px;z-index:200;transition:.3s;max-width:92vw;text-align:center}.toast.s{transform:translateX(-50%)}
+@media(max-width:1060px){.grid,.tiles{grid-template-columns:repeat(3,1fr)}.steps,.sinfo{grid-template-columns:1fr 1fr}.fi{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){nav.m{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 24px;box-shadow:0 10px 20px #0002}nav.m.o{display:flex}.burger{display:block}.hin,.mg,.lst{grid-template-columns:1fr}.seal{display:none}.grid,.tiles{grid-template-columns:1fr 1fr;gap:14px}.tb{justify-content:flex-start;top:80px}.mv{min-height:240px}.band{flex-direction:column;text-align:center}}
+@media(max-width:560px){.steps,.fi,.opt,.sinfo{grid-template-columns:1fr}.cbt{grid-template-columns:1fr}.brand b{font-size:10.5px}.brand img{width:62px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="bar"></div>
 <header class="site"><div class="hi">
- <a class="brand" href="/"><img src="assets/iscam-logo.webp" alt="ISCAM"><b>INSTITUTO SUPERIOR DE<br>CONTABILIDADE E AUDITORIA<br>DE MOÇAMBIQUE</b></a>
- <nav class="m" id="nav"><a href="/">Início</a><a href="/sobre">Sobre</a><a href="/ensino">Ensino</a><a href="/investigacao">Investigação</a><a href="/contactos">Contactos</a><a class="on" href="#">Loja</a></nav>
- <div class="ha"><button class="pill" onclick="openCart()">🛒 Carrinho <span class="cnt" id="cnt">0</span></button><button class="burger" onclick="nav.classList.toggle('o')" aria-label="Menu">☰</button></div>
+ <a class="brand" onclick="go('inicio')"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos"><div><b>INSTITUTO SUPERIOR DE<br>CONTABILIDADE E AUDITORIA<br>DE MOÇAMBIQUE</b><small>O FUTURO COM EXCELÊNCIA · 20 ANOS</small></div></a>
+ <nav class="m" id="nav"><a data-p="inicio" onclick="go('inicio')">Início</a><a data-p="sobre" onclick="go('sobre')">Sobre</a><a data-p="ensino" onclick="go('ensino')">Ensino</a><a data-p="investigacao" onclick="go('investigacao')">Investigação</a><a data-p="contactos" onclick="go('contactos')">Contactos</a><a class="shop" data-p="loja" onclick="go('loja')">🛍 Loja</a></nav>
+ <div class="ha"><button class="pill" onclick="openCart()">🛒 <span class="cnt" id="cnt">0</span></button><button class="burger" onclick="nav.classList.toggle('o')" aria-label="Menu">☰</button></div>
 </div></header>
 
-<section class="hero"><div class="hin">
- <div>
-  <p class="crumb"><a href="/">ISCAM</a> › Loja</p>
-  <span class="eye">Loja oficial ISCAM · 20 anos</span>
-  <h1>Leve o orgulho de pertencer ao ISCAM</h1>
-  <p class="s">Vestuário, acessórios e identidade oficial do Instituto Superior de Contabilidade e Auditoria de Moçambique — o catálogo completo, num só lugar. Escolha, receba a sua referência, pague no telemóvel e levante perto de si.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn gold" href="#catalogo">Ver catálogo ↓</a><a class="btn ghost" href="#como">Como encomendar</a><a class="btn ghost" href="#estado">Acompanhar encomenda</a></div>
-  <div class="chips"><a class="chip" href="#catalogo"><b>16</b><span>Produtos<br>oficiais</span></a><a class="chip" href="#catalogo"><b>5</b><span>Categorias</span></a><a class="chip" href="#levantamento"><b>11</b><span>Províncias<br>com levantamento</span></a></div>
- </div>
- <div class="seal"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos — O futuro com excelência"></div>
+<!-- INÍCIO -->
+<main class="pg" id="p-inicio">
+<section class="hero"><div class="hin"><div>
+ <span class="eye">ISCAM · 20 anos de excelência</span>
+ <h1>O futuro com excelência.<br>Há 20 anos.</h1>
+ <p class="s">Formação superior em contabilidade, auditoria e gestão em Moçambique. Conheça o ISCAM e leve a nossa identidade consigo na loja oficial.</p>
+ <div class="row"><a class="btn gold" onclick="go('loja')">Visitar a Loja ISCAM</a><a class="btn ghost" onclick="go('ensino')">Oferta de ensino</a></div>
+</div><div class="seal"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos — O futuro com excelência"></div></div></section>
+<section class="sec"><div class="tiles">
+ <div class="tile" onclick="go('sobre')"><span>🏛️</span><b>Sobre o ISCAM</b><p>Quem somos, a nossa estrutura e os 20 anos de história.</p></div>
+ <div class="tile" onclick="go('ensino')"><span>🎓</span><b>Ensino</b><p>Licenciaturas e mestrado em contabilidade, auditoria e marketing.</p></div>
+ <div class="tile" onclick="go('investigacao')"><span>🔬</span><b>Investigação</b><p>Publicações científicas dos docentes do ISCAM.</p></div>
+ <div class="tile" onclick="go('loja')"><span>🛍️</span><b>Loja oficial</b><p>Vestuário, papelaria e identidade. Pague com referência e levante perto de si.</p></div>
 </div></section>
+<section class="sec" style="padding-top:0"><div class="sh"><div><span class="eye" style="color:var(--g)">Em destaque na loja</span><h2>Leve o ISCAM consigo</h2></div><a class="btn out" onclick="go('loja')">Ver toda a loja →</a></div><div class="grid" id="feat"></div></section>
+<section class="sec" style="padding-top:10px"><div class="band"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos"><div><h3>Uma edição especial: ISCAM 20 Anos</h3><p>O selo comemorativo está presente em todos os artigos da loja, com uma colecção de edição limitada para assinalar duas décadas de formação em Moçambique.</p><div class="row" style="margin-top:14px"><a class="btn" onclick="go('loja');setF('20 Anos')">Ver colecção 20 Anos</a></div></div></div></section>
+</main>
 
+<!-- SOBRE -->
+<main class="pg" id="p-sobre">
+<section class="hero s"><div class="hin"><div><p class="crumb">ISCAM › Sobre</p><span class="eye">Instituição</span><h1>Sobre o ISCAM</h1><p class="s">Instituto Superior de Contabilidade e Auditoria de Moçambique, em Maputo, a formar profissionais com excelência.</p></div><div class="seal"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos"></div></div></section>
+<section class="sec"><div class="txt">
+ <p>O <b>ISCAM</b> é uma instituição de ensino superior sediada em Maputo, dedicada à formação em contabilidade, auditoria e áreas afins. O lema <b>“O Futuro com Excelência”</b> acompanha a instituição nas celebrações dos seus <b>20 anos</b>.</p>
+ <h3>Marcos</h3><p>O currículo baseado em competências foi introduzido no ISCAM em 2012. Em Novembro de 2022 decorreu a 9.ª Cerimónia de Graduação, com a premiação dos melhores graduados.</p></div>
+ <div class="lst" style="margin-top:26px"><div class="li"><b>DTIC</b><small>Departamento de Tecnologias de Informação e Comunicação.</small></div><div class="li"><b>Administração e Finanças</b><small>Serviços Centrais de Administração e Recursos Humanos.</small></div><div class="li"><b>Comunicação e Publicações</b><small>Imagem institucional, conteúdos e publicações.</small></div><div class="li"><b>Loja ISCAM</b><small>Loja oficial online e física, integrada neste site.</small></div></div>
+ <div class="note">Conteúdo de apoio com informação verificável. Substituir/completar com os textos oficiais de missão, visão, valores e órgãos sociais do site institucional.</div></section>
+</main>
+
+<!-- ENSINO -->
+<main class="pg" id="p-ensino">
+<section class="hero s"><div class="hin"><div><p class="crumb">ISCAM › Ensino</p><span class="eye">Oferta académica</span><h1>Ensino</h1><p class="s">Cursos de licenciatura e mestrado nas áreas de contabilidade, auditoria, fiscalidade e marketing.</p></div><div class="seal"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos"></div></div></section>
+<section class="sec"><div class="sh"><div><span class="eye" style="color:var(--g)">Licenciaturas</span><h2>Cursos</h2></div></div>
+ <div class="lst"><div class="li"><b>Contabilidade e Auditoria</b><small>Licenciatura</small></div><div class="li"><b>Contabilidade e Finanças</b><small>Licenciatura</small></div><div class="li"><b>Contabilidade e Fiscalidade</b><small>Licenciatura</small></div><div class="li"><b>Contabilidade Pública e Autárquica</b><small>Licenciatura</small></div><div class="li"><b>Marketing</b><small>Licenciatura</small></div><div class="li"><b>Auditoria</b><small>Mestrado</small></div></div>
+ <div class="note">Lista com base em fontes públicas; validar com a Direcção Pedagógica (cursos, regimes e vagas actuais) antes de publicar.</div></section>
+</main>
+
+<!-- INVESTIGAÇÃO -->
+<main class="pg" id="p-investigacao">
+<section class="hero s"><div class="hin"><div><p class="crumb">ISCAM › Investigação</p><span class="eye">Publicações</span><h1>Investigação</h1><p class="s">Artigos científicos de docentes do ISCAM sobre contabilidade, auditoria e ensino superior.</p></div><div class="seal"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos"></div></div></section>
+<section class="sec"><div class="lst" style="grid-template-columns:1fr">
+ <div class="li"><b>Análise da implementação do currículo baseado em competências nos currículos de contabilidade nas instituições de ensino superior em Moçambique</b><small>E. M. Mabjaia, F. A. Mahaluça · Revista UI_IPSantarém, 11(2), 2023</small></div>
+ <div class="li"><b>Applicability of probability theory in auditing: Newcomb-Benford law as a procedure for data compliance analysis</b><small>E. Muchine, E. Mabjaia, A. Vilanculos, F. Mahaluça · Revista UI_IPSantarém</small></div></div>
+ <div class="note">Adicionar a Revista Científica, projectos e linhas de investigação oficiais do ISCAM.</div></section>
+</main>
+
+<!-- CONTACTOS -->
+<main class="pg" id="p-contactos">
+<section class="hero s"><div class="hin"><div><p class="crumb">ISCAM › Contactos</p><span class="eye">Fale connosco</span><h1>Contactos</h1><p class="s">Estamos em Maputo. Visite-nos, ligue ou escreva.</p></div><div class="seal"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos"></div></div></section>
+<section class="sec"><div class="lst"><div class="li"><b>📍 Morada</b><small>Rua John Issa Nº 93/Rc, Maputo, Moçambique</small></div><div class="li"><b>📞 Telefone</b><small><a href="tel:+25821328657">+258 21 32 86 57</a></small></div><div class="li"><b>✉️ Email</b><small><a href="mailto:info@iscam.ac.mz">info@iscam.ac.mz</a></small></div><div class="li"><b>🛍 Loja ISCAM</b><small>Loja física nas instalações do ISCAM · <a onclick="go('loja','fisica')" style="cursor:pointer;color:var(--w)">ver loja</a></small></div></div>
+ <form class="txt" style="margin-top:28px;max-width:560px" onsubmit="event.preventDefault();location.href='mailto:info@iscam.ac.mz?subject='+encodeURIComponent('Contacto via site — '+nm2.value)+'&body='+encodeURIComponent(ms.value)"><div class="fl"><label>Nome</label><input class="in" id="nm2" required style="width:100%;border-radius:10px"></div><div class="fl"><label>Mensagem</label><textarea class="in" id="ms" rows="4" required style="width:100%;border-radius:10px"></textarea></div><button class="btn" type="submit">Enviar mensagem</button></form></section>
+</main>
+
+<!-- LOJA -->
+<main class="pg" id="p-loja">
+<section class="hero"><div class="hin"><div>
+ <p class="crumb">ISCAM › Loja</p><span class="eye">Loja oficial ISCAM · 20 anos</span>
+ <h1>Leve o orgulho de pertencer ao ISCAM</h1>
+ <p class="s">Vestuário, acessórios, papelaria e identidade oficial do ISCAM. Escolha, receba a sua referência, pague no telemóvel e levante perto de si — na loja física, numa serigrafia ou gráfica parceira.</p>
+ <div class="row"><a class="btn gold" onclick="sc('catalogo')">Ver catálogo ↓</a><a class="btn ghost" onclick="sc('fisica')">Loja física</a><a class="btn ghost" onclick="sc('estado')">Acompanhar encomenda</a></div>
+ <div class="chips"><a class="chip" onclick="sc('catalogo')"><b id="nprod">36</b><span>Produtos<br>oficiais</span></a><a class="chip" onclick="sc('catalogo')"><b>7</b><span>Categorias</span></a><a class="chip" onclick="sc('levant')"><b>11</b><span>Províncias<br>com levantamento</span></a></div>
+</div><div class="seal"><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos"></div></div></section>
+<div class="sub"><a onclick="sc('catalogo')">Catálogo</a><a onclick="sc('fisica')">Loja física</a><a onclick="sc('como')">Como encomendar</a><a onclick="sc('levant')">Levantamento</a><a onclick="sc('estado')">Acompanhar encomenda</a></div>
 <div class="tb" id="tb"></div>
-
 <section class="sec" id="catalogo">
  <div class="sh"><div><span class="eye" style="color:var(--g)">Produtos oficiais</span><h2>Catálogo</h2><p id="rc"></p></div>
   <div class="ctl"><input id="q" class="in" placeholder="Pesquisar (ex.: polo, caneca…)" oninput="draw()"><select id="so" class="in" onchange="draw()"><option value="">Ordenar</option><option value="a">Preço ↑</option><option value="d">Preço ↓</option><option value="n">Nome A–Z</option></select></div></div>
  <div class="grid" id="grid"></div>
- <p style="text-align:center;font-size:12px;color:#a89a94;margin-top:28px">Preços em meticais (MT), alinhados com a tabela de preços de referência. Fotografias reais dos artigos ISCAM serão publicadas após produção; as ilustrações são representativas.</p>
+ <p style="text-align:center;font-size:12px;color:#a89a94;margin-top:26px">Preços em meticais (MT). Artigos “Sob consulta” aguardam preço oficial: peça orçamento e a equipa responde por WhatsApp. Imagens ilustrativas; fotografias reais após produção.</p>
+</section>
+
+<section class="sec" id="fisica">
+ <div class="sh"><div><span class="eye" style="color:var(--g)">Experiência presencial</span><h2>Loja física ISCAM</h2><p>Veja, experimente e leve. Toque num artigo para o abrir.</p></div><a class="btn" onclick="sc('levant')">Como levantar →</a></div>
+ <div class="store" id="store"></div>
+ <div class="sinfo"><div><b>📍 Onde</b>Instalações do ISCAM, Rua John Issa Nº 93/Rc, Maputo.</div><div><b>🧵 Provar e escolher</b>Experimente o vestuário e confirme tamanhos e cores.</div><div><b>💳 Pagar no balcão</b>POS, numerário ou referência M-Pesa/e-Mola (a confirmar).</div><div><b>📦 Levantar encomendas</b>Apresente a sua referência e leve o pedido online. Horário: a confirmar.</div></div>
 </section>
 
 <section class="alt" id="como"><div>
  <div class="sh" style="justify-content:center;text-align:center"><div><span class="eye" style="color:var(--w2)">Encomendas simples</span><h2>Escolha. Pague com referência. Levante.</h2></div></div>
  <div class="steps">
   <div class="st"><i>1</i><h3>Escolha o produto</h3><p>Seleccione cor, tamanho e quantidade e adicione ao carrinho.</p></div>
-  <div class="st"><i>2</i><h3>Receba a referência</h3><p>Indique o telemóvel e o ponto de levantamento. Recebe logo uma referência de pagamento única.</p></div>
-  <div class="st"><i>3</i><h3>Pague no telemóvel</h3><p>Use a referência no M-Pesa, e-Mola ou transferência. É notificado por WhatsApp/SMS quando o pagamento for confirmado.</p></div>
-  <div class="st"><i>4</i><h3>Levante o artigo</h3><p>Levante no ISCAM, numa serigrafia ou gráfica parceira, apresentando a referência.</p></div>
- </div>
-</div></section>
+  <div class="st"><i>2</i><h3>Receba a referência</h3><p>Indique o telemóvel e o ponto de levantamento. A referência única aparece logo.</p></div>
+  <div class="st"><i>3</i><h3>Pague no telemóvel</h3><p>Use a referência no M-Pesa, e-Mola ou transferência. É notificado quando o pagamento for confirmado.</p></div>
+  <div class="st"><i>4</i><h3>Levante o artigo</h3><p>No ISCAM, numa serigrafia ou gráfica parceira, com a sua referência.</p></div>
+ </div></div></section>
 
-<section class="sec" id="levantamento">
- <div class="sh"><div><span class="eye" style="color:var(--g)">Levantamento em todo o país</span><h2>Pontos de levantamento</h2><p>Instituição, serigrafias e gráficas parceiras — Maputo e restantes províncias.</p></div>
-  <select id="pv" class="in" onchange="drawPk()"></select></div>
- <div class="pkl" id="pkl" style="max-height:none"></div>
+<section class="sec" id="levant">
+ <div class="sh"><div><span class="eye" style="color:var(--g)">Levantamento em todo o país</span><h2>Pontos de levantamento</h2><p>Instituição, serigrafias e gráficas parceiras — Maputo e restantes províncias.</p></div><select id="pv" class="in" onchange="drawPk()"></select></div>
+ <div class="pkl" id="pkl"></div>
 </section>
-
-<section class="sec" id="estado" style="padding-top:20px">
- <div class="trk"><span class="eye">Acompanhe</span><h2>Estado da sua encomenda</h2><p>Introduza a referência recebida (ex.: ISC-240101-1234-5).</p>
-  <div class="row"><input id="tref" class="in" placeholder="ISC-…"><button class="btn gold" onclick="track()">Consultar</button></div><div id="tr"></div></div>
-</section>
+<section class="sec" id="estado" style="padding-top:20px"><div class="trk"><span class="eye">Acompanhe</span><h2>Estado da sua encomenda</h2><p>Introduza a referência recebida (ex.: ISC-261203-4821-7).</p>
+ <div class="row"><input id="tref" class="in" placeholder="ISC-…" style="flex:1"><button class="btn gold" onclick="track()">Consultar</button></div><div id="tr"></div></div></section>
+</main>
 
 <footer class="ft"><div class="fi">
- <p class="q">Formando profissionais com excelência, rigor e compromisso com o desenvolvimento de Moçambique.</p>
- <div><h4>Institucional</h4><a href="/sobre">Sobre o ISCAM</a><a href="/ensino">Ensino</a><a href="/investigacao">Investigação</a></div>
- <div><h4>Loja</h4><a href="#catalogo">Catálogo</a><a href="#levantamento">Levantamento</a><a href="#estado">Acompanhar encomenda</a></div>
- <div><h4>Contactos</h4><a>Rua John Issa Nº 93/Rc, Maputo</a><a href="tel:+25821328657">+258 21 32 86 57</a><a href="mailto:info@iscam.ac.mz">info@iscam.ac.mz</a><a href="/contactos">Contacte-nos →</a></div>
+ <div><img src="assets/iscam-logo.webp" alt="ISCAM 20 anos"><p class="q">O futuro com excelência. 20 anos a formar profissionais para Moçambique.</p></div>
+ <div><h4>ISCAM</h4><a onclick="go('inicio')">Início</a><a onclick="go('sobre')">Sobre</a><a onclick="go('ensino')">Ensino</a><a onclick="go('investigacao')">Investigação</a></div>
+ <div><h4>Loja</h4><a onclick="go('loja','catalogo')">Catálogo</a><a onclick="go('loja','fisica')">Loja física</a><a onclick="go('loja','levant')">Levantamento</a><a onclick="go('loja','estado')">Acompanhar encomenda</a></div>
+ <div><h4>Contactos</h4><a onclick="go('contactos')">Rua John Issa Nº 93/Rc, Maputo</a><a href="tel:+25821328657">+258 21 32 86 57</a><a href="mailto:info@iscam.ac.mz">info@iscam.ac.mz</a></div>
 </div><div class="fb">© 2026 Instituto Superior de Contabilidade e Auditoria de Moçambique. Todos os direitos reservados.</div></footer>
 
 <div class="mb" id="mb" onclick="if(event.target===this)closeM()"><div class="md"><button class="x" onclick="closeM()" aria-label="Fechar">×</button><div class="mg">
- <div class="mv"><span class="lg"><img src="assets/iscam-logo.webp" alt="ISCAM"></span><span id="mem"></span></div>
+ <div class="mv" id="mv"></div>
  <div class="mc"><span class="cat" id="mcat"></span><h2 id="mn" style="margin:6px 0"></h2><div class="pr" style="margin:6px 0" id="mp"></div><p id="md" style="color:var(--mu);font-size:13px;line-height:1.6"></p>
   <div class="fl"><label>Cor</label><div class="sws" id="msw"></div></div>
-  <div class="fl" id="szf"><label>Tamanho</label><select id="msz" class="in"><option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select></div>
-  <div class="fl"><label>Quantidade</label><input type="number" id="mq" class="in" min="1" value="1"></div>
-  <button class="btn" style="width:100%" onclick="add()">Adicionar ao carrinho</button>
+  <div class="fl" id="szf"><label>Tamanho</label><select id="msz" class="in"><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></div>
+  <div class="fl" id="qf"><label>Quantidade</label><input type="number" id="mq" class="in" min="1" value="1"></div>
+  <button class="btn" style="width:100%" id="mad" onclick="add()">Adicionar ao carrinho</button><a class="btn gold" style="width:100%;display:none" id="mqt" target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
   <div style="margin-top:16px;font-size:12px;color:var(--mu)">Combine com:</div><div class="rel" id="rel"></div>
  </div></div></div></div>
 
-<aside class="dr" id="dr"><div style="display:flex;justify-content:space-between;align-items:center"><h2>O seu carrinho</h2><button class="pill" onclick="closeCart()">Fechar ×</button></div>
- <div id="ci"></div><div class="tot"><span>Total</span><span id="ct">0 MT</span></div>
- <form id="fo" onsubmit="order(event)">
+<aside class="dr" id="dr"><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">O seu pedido</h2><button class="pill" onclick="closeCart()">Fechar ×</button></div>
+ <div class="stp"><b class="on">1 Carrinho</b><b>2 Dados</b><b>3 Pagar</b></div>
+ <div id="s1"><div id="ci"></div><div class="tot"><span>Total</span><span id="ct">0 MT</span></div><button class="btn" style="width:100%" id="nx" onclick="setStep(2)">Continuar</button></div>
+ <form id="s2" onsubmit="order(event)" style="display:none">
   <div class="fl"><label>Nome completo</label><input class="in" id="nm" required></div>
-  <div class="fl"><label>Telemóvel (para notificações)</label><input class="in" id="ph" required inputmode="tel" placeholder="+258 8X XXX XXXX" pattern="[+0-9 ]{9,16}"></div>
-  <div class="fl"><label>Email (opcional)</label><input class="in" id="em" type="email"></div>
+  <div class="fl"><label>Telemóvel (recebe a notificação)</label><input class="in" id="ph" required inputmode="tel" placeholder="+258 8X XXX XXXX" pattern="[+0-9 ]{9,16}"></div>
   <div class="fl"><label>Província</label><select class="in" id="fp" onchange="fillPk()"></select></div>
   <div class="fl"><label>Onde levantar</label><select class="in" id="fk" required></select></div>
-  <div class="fl"><label>Pagar com</label><div class="opt"><label><input type="radio" name="pay" value="M-Pesa" checked>M-Pesa</label><label><input type="radio" name="pay" value="e-Mola">e-Mola</label><label><input type="radio" name="pay" value="Transferência bancária">Transferência</label><label><input type="radio" name="pay" value="No ponto de levantamento">No levantamento</label></div></div>
-  <div class="fl"><label>Observações</label><textarea class="in" id="ob" rows="2" style="border-radius:10px;width:100%"></textarea></div>
-  <button class="btn" style="width:100%" type="submit">Gerar referência de pagamento</button>
+  <div class="fl"><label>Pagar com</label><div class="opt"><label><input type="radio" name="pay" value="M-Pesa" checked>M-Pesa</label><label><input type="radio" name="pay" value="e-Mola">e-Mola</label><label><input type="radio" name="pay" value="Transferência bancária">Transferência</label><label><input type="radio" name="pay" value="No levantamento">No levantamento</label></div></div>
+  <div class="row" style="margin-top:16px"><button type="button" class="btn out" onclick="setStep(1)">← Voltar</button><button class="btn" style="flex:1" type="submit">Gerar referência</button></div>
  </form>
- <div id="done"></div>
+ <div id="s3" style="display:none"></div>
 </aside>
 <div class="toast" id="toast"></div>
 
 <script>
 /* ===== CONFIGURAÇÃO (a preencher pela DTIC) ===== */
-const CONFIG={
- API:"",                         // ex.: "https://iscam.ac.mz/api/loja" — POST /orders, GET /orders/{ref}
- ENTIDADE:"A CONFIRMAR",         // entidade/conta do operador de pagamento (M-Pesa, e-Mola, banco)
- WHATSAPP:"25821328657", // número da loja para notificações via WhatsApp (confirmar)
- ONLINE_PAYMENTS_LIVE:false      // passar a true só após contratação e testes dos operadores
-};
-const CATS=["Todas","Vestuário","Acessórios","Campus","Papelaria","Identidade"];
-const HEX={"Bordô":"#741817","Vermelho":"#b91c1c","Branco":"#f8fafc","Preto":"#171717","Dourado":"#b99a4b","Cru":"#e8ddc6"};
-const P=[
-{id:1,n:"Polo ISCAM",c:"Vestuário",e:"👕",p:1020,col:["Bordô","Branco","Preto"],sz:1,d:"Polo com bordado do logótipo institucional ISCAM.",tg:"20 ANOS"},
-{id:2,n:"Boné ISCAM",c:"Acessórios",e:"🧢",p:510,col:["Bordô","Preto","Branco"],sz:0,d:"Boné ajustável com bordado ISCAM.",tg:"OFICIAL"},
-{id:3,n:"Bata médica ISCAM",c:"Vestuário",e:"🥼",p:1075,col:["Branco"],sz:1,d:"Bata com logótipo ISCAM, para laboratórios e práticas.",tg:"OFICIAL"},
-{id:4,n:"Moletom ISCAM",c:"Vestuário",e:"🧥",p:2040,col:["Preto","Branco","Bordô"],sz:1,d:"Moletom com identidade ISCAM.",tg:"20 ANOS"},
-{id:5,n:"Camiseta ISCAM",c:"Vestuário",e:"👚",p:1075,col:["Branco","Preto","Bordô"],sz:1,d:"Camiseta com selo ISCAM 20 anos.",tg:"20 ANOS"},
-{id:6,n:"Caneca ISCAM",c:"Campus",e:"☕",p:510,col:["Branco","Bordô"],sz:0,d:"Caneca institucional com o logótipo ISCAM.",tg:"OFICIAL"},
-{id:7,n:"Garrafa térmica ISCAM",c:"Campus",e:"🥤",p:965,col:["Bordô","Preto","Branco"],sz:0,d:"Garrafa reutilizável com marca ISCAM.",tg:"OFICIAL"},
-{id:8,n:"Sacola ISCAM",c:"Acessórios",e:"🛍️",p:565,col:["Cru","Bordô"],sz:0,d:"Sacola reutilizável com impressão ISCAM.",tg:"OFICIAL"},
-{id:9,n:"Caderno ISCAM",c:"Papelaria",e:"📓",p:565,col:["Bordô","Branco"],sz:0,d:"Caderno de apontamentos com capa ISCAM.",tg:"OFICIAL"},
-{id:10,n:"Caneta ISCAM",c:"Papelaria",e:"🖊️",p:305,col:["Bordô","Preto"],sz:0,d:"Caneta personalizada com a marca ISCAM.",tg:"OFICIAL"},
-{id:11,n:"Lápis ISCAM",c:"Papelaria",e:"✏️",p:15,col:["Bordô"],sz:0,d:"Lápis com a marca ISCAM.",tg:"OFICIAL"},
-{id:12,n:"Borracha ISCAM",c:"Papelaria",e:"🧽",p:20,col:["Branco"],sz:0,d:"Borracha com a marca ISCAM.",tg:"OFICIAL"},
-{id:13,n:"Pulseira ISCAM",c:"Identidade",e:"⭕",p:30,col:["Bordô","Preto"],sz:0,d:"Pulseira institucional ISCAM 20 anos.",tg:"20 ANOS"},
-{id:14,n:"Crachá ISCAM",c:"Identidade",e:"🪪",p:75,col:["Bordô","Preto"],sz:0,d:"Crachá e porta-cartão institucional.",tg:"OFICIAL"},
-{id:15,n:"Pin ISCAM",c:"Identidade",e:"📍",p:300,col:["Dourado","Bordô"],sz:0,d:"Pin metálico com o símbolo ISCAM.",tg:"20 ANOS"},
-{id:16,n:"Pack de autocolantes ISCAM",c:"Identidade",e:"🏷️",p:90,col:["Bordô"],sz:0,d:"Pack de autocolantes com a marca ISCAM.",tg:"OFICIAL"}];
+const CONFIG={API:"",ENTIDADE:"A CONFIRMAR",WHATSAPP:"25821328657",ONLINE_PAYMENTS_LIVE:false};
+const LOGO="assets/iscam-logo.webp";
+const HEX={"Bordô":"#741817","Vermelho":"#b91c1c","Branco":"#fbf9f8","Preto":"#1c1c1c","Dourado":"#b99a4b","Cru":"#e8ddc6","Azul":"#1f3a6b"};
+const sh=(h,a)=>{const n=parseInt(h.slice(1),16),f=v=>Math.max(0,Math.min(255,Math.round(a<0?v*(1+a):v+(255-v)*a)));return"#"+[n>>16,n>>8&255,n&255].map(v=>f(v).toString(16).padStart(2,"0")).join("")};
+const Pa=(d,c)=>`<path d="${d}" fill="${c}" stroke="#0003" stroke-width="1.5" stroke-linejoin="round"/>`;
+const LG=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="#b99a4b" stroke-width="${r/9}"/><image href="${LOGO}" x="${x-r*.86}" y="${y-r*.86}" width="${r*1.72}" height="${r*1.72}" preserveAspectRatio="xMidYMid meet"/>`;
+const TEE="M60 40 L85 30 Q100 48 115 30 L140 40 L172 72 L150 94 L138 82 L138 168 L62 168 L62 82 L50 94 L28 72 Z";
+const ART={
+tee:c=>Pa(TEE,c)+LG(100,102,21),
+polo:c=>Pa(TEE,c)+`<path d="M85 30 L100 64 L115 30 L108 27 L100 42 L92 27Z" fill="${sh(c,-.25)}"/><rect x="97" y="64" width="6" height="34" fill="${sh(c,-.15)}"/>`+LG(124,104,13),
+hood:c=>Pa("M52 58 Q100 6 148 58 L178 132 L152 142 L144 104 L144 172 L56 172 L56 104 L48 142 L22 132 Z",c)+`<path d="M76 42 Q100 74 124 42 Q100 22 76 42Z" fill="${sh(c,-.45)}"/><path d="M70 136 H130 L138 168 H62 Z" fill="${sh(c,-.12)}"/>`+LG(100,104,19),
+coat:c=>Pa("M60 36 L88 28 L100 66 L112 28 L140 36 L174 70 L174 170 L150 170 L146 96 L146 176 L54 176 L54 96 L50 170 L26 170 L26 70 Z",c)+`<path d="M100 66 L88 28 M100 66 L112 28" stroke="#0003" fill="none"/><rect x="62" y="130" width="26" height="30" rx="3" fill="none" stroke="#0003"/><rect x="112" y="130" width="26" height="30" rx="3" fill="none" stroke="#0003"/>`+LG(124,92,11),
+jacket:c=>Pa("M60 36 L88 28 L100 44 L112 28 L140 36 L174 70 L170 150 L148 154 L146 96 L146 176 L54 176 L54 96 L52 154 L30 150 L26 70 Z",c)+`<path d="M100 44 V176" stroke="${sh(c,-.4)}" stroke-width="3"/>`+LG(124,92,12),
+vest:c=>Pa("M62 34 L88 28 Q100 56 112 28 L138 34 L148 76 L142 176 L58 176 L52 76 Z",c)+`<path d="M100 56 V176" stroke="#0004" stroke-width="3"/>`+LG(124,94,12),
+apron:c=>Pa("M72 28 L128 28 L126 70 L152 82 L146 182 L54 182 L48 82 L74 70 Z",c)+`<rect x="70" y="124" width="60" height="34" rx="4" fill="${sh(c,-.15)}"/>`+LG(100,96,17),
+cap:c=>Pa("M42 124 Q38 52 100 50 Q162 52 158 124 Z",c)+Pa("M34 124 Q100 106 176 130 Q150 164 94 152 Q52 146 34 124Z",sh(c,-.2))+`<circle cx="100" cy="52" r="5" fill="${sh(c,-.3)}"/>`+LG(100,92,20),
+mug:c=>`<path d="M138 80 H156 Q172 80 172 102 Q172 126 150 126 H138" fill="none" stroke="${sh(c,-.12)}" stroke-width="10"/>`+Pa("M54 58 H138 V150 Q138 172 116 172 H76 Q54 172 54 150 Z",c)+`<ellipse cx="96" cy="58" rx="42" ry="8" fill="${sh(c,-.18)}"/>`+LG(96,114,24),
+bottle:c=>Pa("M86 26 H114 V46 Q132 56 132 78 V172 Q132 184 120 184 H80 Q68 184 68 172 V78 Q68 56 86 46Z",c)+`<rect x="84" y="12" width="32" height="18" rx="4" fill="${sh(c,-.45)}"/>`+LG(100,120,20),
+tote:c=>`<path d="M72 74 Q72 22 100 22 Q128 22 128 74" fill="none" stroke="${sh(c,-.3)}" stroke-width="7"/>`+Pa("M44 72 H156 L166 180 H34Z",c)+LG(100,128,27),
+bag:c=>`<path d="M80 34 Q100 10 120 34" fill="none" stroke="${sh(c,-.4)}" stroke-width="7"/>`+Pa("M54 62 Q54 30 100 30 Q146 30 146 62 V172 Q146 186 132 186 H68 Q54 186 54 172Z",c)+`<rect x="72" y="124" width="56" height="44" rx="8" fill="${sh(c,-.15)}"/>`+LG(100,84,18),
+wallet:c=>Pa("M34 62 H166 Q176 62 176 72 V150 Q176 160 166 160 H34 Q24 160 24 150 V72 Q24 62 34 62Z",c)+`<path d="M24 94 H176" stroke="#0004"/><circle cx="160" cy="112" r="7" fill="#b99a4b"/>`+LG(78,126,19),
+key:c=>`<circle cx="100" cy="42" r="22" fill="none" stroke="#999" stroke-width="5"/>`+Pa("M70 80 H130 Q140 80 140 90 V160 Q140 172 128 172 H72 Q60 172 60 160 V90 Q60 80 70 80Z",c)+LG(100,126,24),
+umb:c=>Pa("M20 108 Q100 -18 180 108 Q158 90 140 108 Q120 90 100 108 Q80 90 60 108 Q42 90 20 108Z",c)+`<path d="M100 108 V162 Q100 184 82 184" fill="none" stroke="#333" stroke-width="6"/>`+LG(100,70,17),
+book:c=>Pa("M54 28 H148 Q156 28 156 36 V172 Q156 180 148 180 H54Z",c)+`<rect x="136" y="28" width="9" height="152" fill="#b99a4b"/>`+[44,68,92,116,140,164].map(y=>`<circle cx="54" cy="${y}" r="4" fill="#ddd"/>`).join("")+LG(94,94,25)+`<rect x="68" y="140" width="52" height="4" fill="#b99a4b"/>`,
+pad:c=>`<rect x="52" y="38" width="96" height="136" rx="4" fill="#fff" stroke="#0003"/><rect x="52" y="38" width="96" height="30" fill="${c}"/>`+[88,104,120,136,152].map(y=>`<path d="M62 ${y} H138" stroke="#ccc"/>`).join("")+LG(100,54,13),
+folder:c=>Pa("M34 54 H84 L96 70 H168 V164 H34Z",sh(c,-.15))+Pa("M34 86 H168 V166 H34Z",c)+LG(100,126,24),
+pen:c=>`<g transform="rotate(-40 100 100)"><rect x="22" y="90" width="140" height="20" rx="10" fill="${c}" stroke="#0003"/><polygon points="162,92 188,100 162,108" fill="#ddd" stroke="#0003"/><rect x="44" y="90" width="30" height="20" fill="#b99a4b"/></g>`+LG(70,134,13),
+pencil:c=>`<g transform="rotate(-40 100 100)"><rect x="34" y="90" width="116" height="20" fill="${c}" stroke="#0003"/><polygon points="150,90 182,100 150,110" fill="#f0d9b0" stroke="#0003"/><polygon points="172,96 182,100 172,104" fill="#222"/><rect x="24" y="90" width="12" height="20" fill="#e9a3a3"/></g>`+LG(70,134,13),
+eraser:c=>`<g transform="rotate(-18 100 100)"><rect x="40" y="68" width="120" height="62" rx="9" fill="#fff" stroke="#0003"/><rect x="40" y="68" width="40" height="62" rx="9" fill="${c==="#fbf9f8"?"#741817":c}"/></g>`+LG(120,100,17),
+band:c=>`<circle cx="100" cy="100" r="62" fill="none" stroke="${c}" stroke-width="26"/><circle cx="100" cy="100" r="75" fill="none" stroke="#0003"/><circle cx="100" cy="100" r="49" fill="none" stroke="#0003"/>`+LG(100,38,14),
+badge:c=>`<path d="M62 8 L100 84 L138 8" fill="none" stroke="#b99a4b" stroke-width="11"/><rect x="58" y="84" width="84" height="98" rx="8" fill="#fff" stroke="#b99a4b" stroke-width="5"/><rect x="66" y="92" width="68" height="14" fill="${c}"/>`+LG(100,134,21)+`<rect x="74" y="164" width="52" height="4" fill="#ccc"/>`,
+lan:c=>`<path d="M58 14 L100 120 L142 14" fill="none" stroke="${c}" stroke-width="15" stroke-linejoin="round"/><rect x="90" y="120" width="20" height="26" rx="3" fill="#999"/>`+LG(100,170,16),
+pin:c=>`<circle cx="100" cy="100" r="60" fill="${c}" stroke="#b99a4b" stroke-width="8"/>`+LG(100,100,46),
+stk:c=>`<g transform="rotate(-12 100 100)"><rect x="30" y="38" width="86" height="86" rx="16" fill="#fff" stroke="#ccc"/>${LG(73,81,30)}</g><g transform="rotate(10 100 100)"><rect x="88" y="82" width="86" height="86" rx="16" fill="${c}" stroke="#0003"/>${LG(131,125,30)}</g>`,
+shield:c=>Pa("M100 20 L162 40 V100 Q162 152 100 184 Q38 152 38 100 V40Z",c)+LG(100,98,35),
+kit:c=>Pa("M30 82 H170 V176 H30Z",c)+Pa("M24 56 H176 V84 H24Z",sh(c,-.2))+`<rect x="94" y="56" width="12" height="120" fill="#b99a4b"/>`+LG(64,130,22),
+case:c=>Pa("M30 80 H170 Q180 80 180 92 V132 Q180 144 170 144 H30 Q20 144 20 132 V92 Q20 80 30 80Z",c)+`<path d="M30 112 H170" stroke="#fff8" stroke-dasharray="6 5" stroke-width="3"/>`+LG(100,112,20)};
+const svg=(t,c)=>`<svg viewBox="0 0 200 200">${ART[t](HEX[c]||c)}</svg>`;
+/* [id,nome,categoria,tipo,preço (MT; null = sob consulta),cores,tamanhos,descrição,etiqueta] — preços = tabela de referência */
+const R=[
+[1,"Polo ISCAM","Vestuário","polo",1020,["Bordô","Branco","Preto"],1,"Polo com bordado do logótipo ISCAM.","OFICIAL"],
+[2,"Camiseta ISCAM","Vestuário","tee",1075,["Branco","Preto","Bordô"],1,"Camiseta com selo ISCAM 20 anos.","20 ANOS"],
+[3,"Moletom ISCAM","Vestuário","hood",2040,["Preto","Branco","Bordô"],1,"Moletom com capuz e identidade ISCAM.","OFICIAL"],
+[4,"Bata médica ISCAM","Vestuário","coat",1075,["Branco"],1,"Bata com logótipo ISCAM.","OFICIAL"],
+[5,"Casaco ISCAM","Vestuário","jacket",null,["Bordô","Preto"],1,"Casaco com fecho e logótipo bordado.","OFICIAL"],
+[6,"Colete ISCAM","Vestuário","vest",null,["Preto","Bordô"],1,"Colete institucional para eventos e equipas.","OFICIAL"],
+[7,"Avental ISCAM","Vestuário","apron",null,["Bordô","Preto"],0,"Avental com bolso e logótipo.","OFICIAL"],
+[8,"Boné ISCAM","Acessórios","cap",510,["Bordô","Preto","Branco"],0,"Boné ajustável com bordado ISCAM.","OFICIAL"],
+[9,"Sacola ISCAM","Acessórios","tote",565,["Cru","Bordô"],0,"Sacola reutilizável com impressão ISCAM.","OFICIAL"],
+[10,"Mochila ISCAM","Acessórios","bag",null,["Preto","Bordô"],0,"Mochila para portátil e material académico.","OFICIAL"],
+[11,"Carteira ISCAM","Acessórios","wallet",null,["Preto","Bordô"],0,"Carteira com logótipo ISCAM.","OFICIAL"],
+[12,"Porta-chaves ISCAM","Acessórios","key",null,["Bordô","Preto"],0,"Porta-chaves institucional.","OFICIAL"],
+[13,"Guarda-chuva ISCAM","Acessórios","umb",null,["Bordô","Preto"],0,"Guarda-chuva com marca ISCAM.","OFICIAL"],
+[14,"Caneca ISCAM","Campus","mug",510,["Branco","Bordô"],0,"Caneca institucional com o logótipo ISCAM.","OFICIAL"],
+[15,"Garrafa térmica ISCAM","Campus","bottle",965,["Bordô","Preto","Branco"],0,"Garrafa reutilizável com marca ISCAM.","OFICIAL"],
+[16,"Caderno ISCAM","Papelaria","book",565,["Bordô","Branco"],0,"Caderno de apontamentos com capa ISCAM.","OFICIAL"],
+[17,"Agenda ISCAM","Papelaria","book",null,["Bordô","Preto"],0,"Agenda académica e profissional.","OFICIAL"],
+[18,"Bloco de notas ISCAM","Papelaria","pad",null,["Bordô"],0,"Bloco de notas com cabeçalho ISCAM.","OFICIAL"],
+[19,"Caneta ISCAM","Papelaria","pen",305,["Bordô","Preto"],0,"Caneta personalizada com a marca ISCAM.","OFICIAL"],
+[20,"Lápis ISCAM","Papelaria","pencil",15,["Bordô"],0,"Lápis com a marca ISCAM.","OFICIAL"],
+[21,"Borracha ISCAM","Papelaria","eraser",20,["Branco"],0,"Borracha com a marca ISCAM.","OFICIAL"],
+[22,"Pasta ISCAM","Papelaria","folder",null,["Bordô","Preto"],0,"Pasta de arquivo com logótipo.","OFICIAL"],
+[23,"Estojo ISCAM","Papelaria","case",null,["Bordô","Preto"],0,"Estojo com fecho e marca ISCAM.","OFICIAL"],
+[24,"Crachá ISCAM","Identidade","badge",75,["Bordô","Preto"],0,"Crachá e porta-cartão institucional.","OFICIAL"],
+[25,"Cordão ISCAM","Identidade","lan",null,["Bordô","Preto"],0,"Cordão para crachá com a marca ISCAM.","OFICIAL"],
+[26,"Pulseira ISCAM","Identidade","band",30,["Bordô","Preto"],0,"Pulseira institucional ISCAM 20 anos.","20 ANOS"],
+[27,"Pin ISCAM","Identidade","pin",300,["Dourado","Bordô"],0,"Pin metálico com o símbolo ISCAM.","OFICIAL"],
+[28,"Pack de autocolantes ISCAM","Identidade","stk",90,["Bordô"],0,"Pack de autocolantes com a marca ISCAM.","OFICIAL"],
+[29,"Distintivo ISCAM","Identidade","shield",null,["Bordô","Dourado"],0,"Distintivo institucional.","OFICIAL"],
+[30,"Pasta executiva ISCAM","Institucional","folder",null,["Preto","Bordô"],0,"Pasta executiva para reuniões e protocolo.","INSTITUCIONAL"],
+[31,"Brinde protocolar ISCAM","Institucional","kit",null,["Bordô"],0,"Brinde para parceiros e visitas oficiais.","INSTITUCIONAL"],
+[32,"Kit de acolhimento ISCAM","Institucional","kit",null,["Bordô","Preto"],0,"Kit para novos estudantes e colaboradores.","INSTITUCIONAL"],
+[33,"Camiseta 20 Anos — edição limitada","20 Anos","tee",1075,["Branco","Bordô"],1,"Camiseta comemorativa com o selo dos 20 anos.","LIMITADA"],
+[34,"Caneca 20 Anos","20 Anos","mug",510,["Branco","Bordô"],0,"Caneca comemorativa com o selo dos 20 anos.","LIMITADA"],
+[35,"Pin 20 Anos","20 Anos","pin",300,["Dourado"],0,"Pin comemorativo dos 20 anos.","LIMITADA"],
+[36,"Agenda 20 Anos","20 Anos","book",null,["Bordô"],0,"Agenda comemorativa, edição limitada.","LIMITADA"]];
+const P=R.map(a=>({id:a[0],n:a[1],c:a[2],t:a[3],p:a[4],col:a[5],sz:a[6],d:a[7],tg:a[8]}));
+const CATS=["Todas","Vestuário","Acessórios","Campus","Papelaria","Identidade","Institucional","20 Anos"];
 const PROV=["Maputo Cidade","Maputo Província","Gaza","Inhambane","Sofala","Manica","Tete","Zambézia","Nampula","Cabo Delgado","Niassa"];
 /* Pontos de levantamento: substituir "a designar" pelos parceiros reais após acordo */
-const PK=[{id:"campus",pv:"Maputo Cidade",n:"ISCAM — Instalações (Rua John Issa, Nº 93/Rc)",t:"INSTITUIÇÃO",ok:1}];
-PROV.forEach((v,i)=>{PK.push({id:"s"+i,pv:v,n:"Serigrafia parceira — a designar",t:"SERIGRAFIA"},{id:"g"+i,pv:v,n:"Gráfica parceira — a designar",t:"GRÁFICA"})});
-const $=i=>document.getElementById(i),mt=n=>n.toLocaleString("pt-PT")+" MT";
-let act="Todas",cur=null,cc="",cart=[];const sel={};
+const PK=[{id:"campus",pv:"Maputo Cidade",n:"ISCAM — Loja física (Rua John Issa, Nº 93/Rc)",t:"INSTITUIÇÃO",ok:1}];
+PROV.forEach((v,i)=>PK.push({id:"s"+i,pv:v,n:"Serigrafia parceira — a designar",t:"SERIGRAFIA"},{id:"g"+i,pv:v,n:"Gráfica parceira — a designar",t:"GRÁFICA"}));
+const $=i=>document.getElementById(i),mt=n=>n.toLocaleString("pt-PT")+" MT",nz=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+let act="Todas",cur=null,cc="",cart=[],step=1;const sel={};
 try{cart=JSON.parse(localStorage.getItem("iscam_cart")||"[]")}catch(e){}
-function save(){try{localStorage.setItem("iscam_cart",JSON.stringify(cart))}catch(e){}}
-function toast(t){const e=$("toast");e.textContent=t;e.classList.add("s");setTimeout(()=>e.classList.remove("s"),2600)}
-function norm(s){return s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()}
-$("tb").innerHTML=CATS.map(c=>`<button class="f ${c==act?"on":""}" onclick="act='${c}';document.querySelectorAll('.f').forEach(b=>b.classList.toggle('on',b.textContent=='${c}'));draw()">${c}</button>`).join("");
-function draw(){
- let q=norm($("q").value),l=P.filter(p=>(act=="Todas"||p.c==act)&&norm(p.n+" "+p.c+" "+p.d).includes(q)),s=$("so").value;
- if(s=="a")l.sort((a,b)=>a.p-b.p);if(s=="d")l.sort((a,b)=>b.p-a.p);if(s=="n")l.sort((a,b)=>a.n.localeCompare(b.n));
- $("rc").textContent=l.length+" produtos disponíveis · todos com a marca ISCAM";
- $("grid").innerHTML=l.length?l.map(p=>{const c=sel[p.id]||p.col[0];return`<article class="card"><div class="vis"><span class="lg"><img src="assets/iscam-logo.webp" alt="ISCAM"></span><span class="tag">${p.tg}</span><span class="em">${p.e}</span><span class="tint" style="background:${HEX[c]}"></span></div><div class="cb"><span class="cat">${p.c}</span><h3>${p.n}</h3><div class="sw">${p.col.map(x=>`<i title="${x}" class="${x==c?"on":""}" style="background:${HEX[x]}" onclick="sel[${p.id}]='${x}';draw()"></i>`).join("")}</div><p class="stk">● Disponível</p><div class="pr">${mt(p.p)}</div><div class="cbt"><button class="btn out" onclick="openM(${p.id})">Ver cores</button><button class="btn" onclick="openM(${p.id})">Ver produto</button></div></div></article>`}).join(""):`<div class="empty">Sem resultados para “${$("q").value}”. Tente “polo”, “caneca” ou “caderno”.</div>`}
-function openM(id,c){cur=P.find(p=>p.id==id);cc=c||sel[id]||cur.col[0];$("mem").textContent=cur.e;$("mcat").textContent=cur.c;$("mn").textContent=cur.n;$("mp").textContent=mt(cur.p);$("md").textContent=cur.d;$("szf").style.display=cur.sz?"":"none";$("mq").value=1;
- $("msw").innerHTML=cur.col.map(x=>`<button title="${x}" class="${x==cc?"on":""}" style="background:${HEX[x]}" onclick="cc='${x}';[...$('msw').children].forEach(b=>b.classList.toggle('on',b.title=='${x}'))"></button>`).join("");
- $("rel").innerHTML=P.filter(p=>p.c!=cur.c&&p.id!=cur.id).sort(()=>.5-Math.random()).slice(0,3).map(p=>`<button onclick="openM(${p.id})">${p.e} ${p.n} · ${mt(p.p)}</button>`).join("");$("mb").classList.add("show")}
+const save=()=>{try{localStorage.setItem("iscam_cart",JSON.stringify(cart))}catch(e){}};
+function toast(t,ms){const e=$("toast");e.textContent=t;e.classList.add("s");setTimeout(()=>e.classList.remove("s"),ms||2600)}
+/* navegação */
+function go(p,sub){document.querySelectorAll(".pg").forEach(s=>s.classList.toggle("on",s.id=="p-"+p));document.querySelectorAll("nav.m a").forEach(a=>a.classList.toggle("on",a.dataset.p==p));$("nav").classList.remove("o");closeM();closeCart();history.replaceState(null,"","#"+p);sub?setTimeout(()=>sc(sub),60):window.scrollTo(0,0)}
+function sc(id){if(!$("p-loja").classList.contains("on"))go("loja",id);else $(id).scrollIntoView({behavior:"smooth"})}
+function setF(c){act=c;draw();rtb()}
+function rtb(){$("tb").innerHTML=CATS.map(c=>`<button class="f ${c==act?"on":""}" onclick="setF('${c}')">${c}</button>`).join("")}
+/* catálogo */
+function card(p){const c=sel[p.id]||p.col[0];return`<article class="card"><div class="vis" onclick="openM(${p.id})"><span class="tag">${p.tg}</span>${svg(p.t,c)}</div><div class="cb"><span class="cat">${p.c}</span><h3>${p.n}</h3><div class="sw">${p.col.map(x=>`<i title="${x}" class="${x==c?"on":""}" style="background:${HEX[x]}" onclick="sel[${p.id}]='${x}';draw();feat()"></i>`).join("")}</div>${p.p?`<p class="stk">● Disponível</p><div class="pr">${mt(p.p)}</div>`:`<p class="stk q">● Preço a confirmar</p><div class="pr q">Sob consulta</div>`}<div class="cbt"><button class="btn out" onclick="openM(${p.id})">Ver cores</button><button class="btn" onclick="openM(${p.id})">${p.p?"Ver produto":"Pedir preço"}</button></div></div></article>`}
+function draw(){let q=nz($("q").value),l=P.filter(p=>(act=="Todas"||p.c==act)&&nz(p.n+" "+p.c+" "+p.d).includes(q)),s=$("so").value;
+ if(s=="a")l.sort((a,b)=>(a.p||1e9)-(b.p||1e9));if(s=="d")l.sort((a,b)=>(b.p||0)-(a.p||0));if(s=="n")l.sort((a,b)=>a.n.localeCompare(b.n));
+ $("rc").textContent=l.length+" produtos · todos com a marca ISCAM";$("grid").innerHTML=l.length?l.map(card).join(""):`<div class="empty">Sem resultados para “${$("q").value}”. Tente “polo”, “caneca” ou “caderno”.</div>`}
+function feat(){$("feat").innerHTML=[1,3,14,16].map(i=>card(P.find(p=>p.id==i))).join("")}
+function openM(id,c){cur=P.find(p=>p.id==id);cc=c||sel[id]||cur.col[0];showM()}
+function showM(){$("mv").innerHTML=svg(cur.t,cc);$("mcat").textContent=cur.c;$("mn").textContent=cur.n;$("mp").textContent=cur.p?mt(cur.p):"Sob consulta";$("md").textContent=cur.d;$("szf").style.display=cur.sz?"":"none";$("mq").value=1;
+ $("qf").style.display=$("mad").style.display=cur.p?"":"none";const w=$("mqt");w.style.display=cur.p?"none":"flex";w.href=`https://wa.me/${CONFIG.WHATSAPP}?text=${encodeURIComponent("Olá ISCAM Store! Gostaria de saber o preço de: "+cur.n+" ("+cc+")")}`;
+ $("msw").innerHTML=cur.col.map(x=>`<button title="${x}" class="${x==cc?"on":""}" style="background:${HEX[x]}" onclick="cc='${x}';showM()"></button>`).join("");
+ $("rel").innerHTML=P.filter(p=>p.c!=cur.c&&p.p).sort(()=>.5-Math.random()).slice(0,3).map(p=>`<button onclick="openM(${p.id})">${p.n} · ${mt(p.p)}</button>`).join("");$("mb").classList.add("show")}
 function closeM(){$("mb").classList.remove("show")}
 function add(){const q=Math.max(1,+$("mq").value||1),s=cur.sz?$("msz").value:"Único",k=cur.id+cc+s,o=cart.find(x=>x.k==k);o?o.q+=q:cart.push({k,id:cur.id,c:cc,s,q});save();closeM();rc();openCart();toast("Adicionado ao carrinho")}
-function total(){return cart.reduce((a,x)=>a+x.q*P.find(p=>p.id==x.id).p,0)}
-function rc(){$("cnt").textContent=cart.reduce((a,x)=>a+x.q,0);$("ci").innerHTML=cart.length?cart.map((x,i)=>{const p=P.find(p=>p.id==x.id);return`<div class="line"><div><b>${p.n}</b><br><span style="color:#827879">${x.c} · ${x.s}</span></div><div class="qty"><button onclick="qt(${i},-1)">−</button>${x.q}<button onclick="qt(${i},1)">+</button></div><b>${mt(p.p*x.q)}</b></div>`}).join(""):`<div class="empty" style="padding:30px 0">O carrinho está vazio.</div>`;$("ct").textContent=mt(total())}
+const total=()=>cart.reduce((a,x)=>a+x.q*P.find(p=>p.id==x.id).p,0);
+function rc(){$("cnt").textContent=cart.reduce((a,x)=>a+x.q,0);$("ci").innerHTML=cart.length?cart.map((x,i)=>{const p=P.find(p=>p.id==x.id);return`<div class="line"><div><b>${p.n}</b><br><span style="color:#827879">${x.c} · ${x.s}</span></div><div class="qty"><button onclick="qt(${i},-1)">−</button>${x.q}<button onclick="qt(${i},1)">+</button></div><b>${mt(p.p*x.q)}</b></div>`}).join(""):`<div class="empty" style="padding:30px 0">O carrinho está vazio.<br><a class="btn out" style="margin-top:14px" onclick="go('loja','catalogo')">Ver catálogo</a></div>`;$("ct").textContent=mt(total());$("nx").disabled=!cart.length}
 function qt(i,d){cart[i].q+=d;if(cart[i].q<1)cart.splice(i,1);save();rc()}
-function openCart(){$("dr").classList.add("open")}function closeCart(){$("dr").classList.remove("open")}
+function setStep(n){step=n;[1,2,3].forEach(i=>$("s"+i).style.display=i==n?"":"none");document.querySelectorAll(".stp b").forEach((b,i)=>b.classList.toggle("on",i<n))}
+function openCart(){setStep(cart.length||step==3?step:1);$("dr").classList.add("open")}function closeCart(){$("dr").classList.remove("open")}
+/* levantamento */
 function drawPk(){const v=$("pv").value;$("pkl").innerHTML=PK.filter(k=>k.pv==v).map(k=>`<div class="pi"><div><b>${k.n}</b><small>${k.pv}${k.ok?"":" · parceiro por confirmar"}</small></div><span class="t">${k.t}</span></div>`).join("")}
 function fillPk(){$("fk").innerHTML=PK.filter(k=>k.pv==$("fp").value).map(k=>`<option value="${k.id}">${k.t} — ${k.n}</option>`).join("")}
 $("pv").innerHTML=$("fp").innerHTML=PROV.map(v=>`<option>${v}</option>`).join("");drawPk();fillPk();
+/* encomendas e pagamento */
 function mkref(){const d=new Date(),y=String(d.getFullYear()).slice(2)+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0"),r=String(Math.floor(Math.random()*9000)+1000);let s=0;(y+r).split("").forEach((c,i)=>s+=(+c)*(i%2?3:1));return`ISC-${y}-${r}-${(10-s%10)%10}`}
-function orders(){try{return JSON.parse(localStorage.getItem("iscam_orders")||"{}")}catch(e){return{}}}
-const STAT=["Referência gerada","Pagamento confirmado","Em preparação","Pronto para levantamento","Levantado"];
-async function order(e){e.preventDefault();if(!cart.length){toast("Adicione produtos ao carrinho");return}
- const k=PK.find(x=>x.id==$("fk").value),pay=document.querySelector("[name=pay]:checked").value,
- o={ref:mkref(),nome:$("nm").value,tel:$("ph").value,email:$("em").value,total:total(),pay,pv:$("fp").value,ponto:k.n+" ("+k.t+")",obs:$("ob").value,s:0,t:Date.now(),items:cart.map(x=>({...x,n:P.find(p=>p.id==x.id).n}))};
- let live=false;if(CONFIG.API){try{const r=await fetch(CONFIG.API+"/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(o)});live=r.ok}catch(_){}}
- const all=orders();all[o.ref]=o;try{localStorage.setItem("iscam_orders",JSON.stringify(all))}catch(_){}
- const txt=encodeURIComponent(`Olá ISCAM Store! Encomenda ${o.ref}\n${o.items.map(i=>`${i.q}x ${i.n} (${i.c}, ${i.s})`).join("\n")}\nTotal: ${mt(o.total)}\nLevantamento: ${o.ponto}`);
- $("done").innerHTML=`<div class="ref"><small>A sua referência</small><b>${o.ref}</b><small>${mt(o.total)} · ${pay}</small></div>
- <p style="font-size:13px;line-height:1.6"><b>Como pagar:</b> ${pay=="No ponto de levantamento"?"pague no ponto de levantamento, apresentando a referência.":`no telemóvel, use ${pay} com a referência acima. Entidade/conta: <b>${CONFIG.ENTIDADE}</b>.`}<br><b>Levantamento:</b> ${o.ponto}, ${o.pv}.</p>
- <p style="font-size:13px">Notificação para <b>${o.tel}</b>: ${live?"enviada por SMS/WhatsApp.":"será enviada assim que o pagamento for confirmado."}</p>
- <a class="btn gold" style="width:100%" target="_blank" rel="noopener" href="https://wa.me/${CONFIG.WHATSAPP}?text=${txt}">Enviar pedido por WhatsApp</a>
- ${CONFIG.ONLINE_PAYMENTS_LIVE?"":`<div class="note"><b>Modo piloto:</b> os pagamentos digitais ainda não estão activos; a confirmação é feita pela tesouraria com base na referência. Não é cobrado nenhum valor nesta página.</div>`}`;
- cart=[];save();rc();$("fo").style.display="none";$("tref").value=o.ref}
-async function track(){const r=$("tref").value.trim().toUpperCase();let o=orders()[r];
- if(CONFIG.API){try{const x=await fetch(CONFIG.API+"/orders/"+r);if(x.ok)o=await x.json()}catch(_){}}
- $("tr").innerHTML=o?`<div style="margin-top:6px"><b>${o.ref}</b> · ${mt(o.total)} · ${o.ponto}</div><div class="pg">${STAT.map((_,i)=>`<span class="${i<=o.s?"d":""}"></span>`).join("")}</div><b>${STAT[o.s]}</b><div style="font-size:12px;opacity:.85;margin-top:6px">${o.items.map(i=>i.q+"× "+i.n).join(" · ")}</div>`:`<p style="margin-top:12px">Referência não encontrada. Confirme o formato ISC-AAMMDD-XXXX-X.</p>`}
+const orders=()=>{try{return JSON.parse(localStorage.getItem("iscam_orders")||"{}")}catch(e){return{}}};
+const putO=o=>{const a=orders();a[o.ref]=o;try{localStorage.setItem("iscam_orders",JSON.stringify(a))}catch(_){}};
+const STAT=["Referência gerada — a aguardar pagamento","Pagamento confirmado","Em preparação","Pronto para levantamento","Levantado"];
+const HOWTO={"M-Pesa":["Abra o M-Pesa e escolha o pagamento por entidade/referência.","Introduza a entidade, a referência e o valor indicados.","Confirme com o seu PIN. Receberá a notificação."],"e-Mola":["Abra o e-Mola e escolha o pagamento por entidade/referência.","Introduza a entidade, a referência e o valor indicados.","Confirme com o seu PIN. Receberá a notificação."],"Transferência bancária":["Transfira o valor para a conta indicada pela tesouraria.","Use a referência como descritivo.","Receberá a notificação quando for reconciliado."],"No levantamento":["Dirija-se ao ponto escolhido.","Apresente a referência e pague no balcão.","Levante o artigo na hora."]};
+async function order(e){e.preventDefault();if(!cart.length)return;const k=PK.find(x=>x.id==$("fk").value),pay=document.querySelector("[name=pay]:checked").value,
+ o={ref:mkref(),nome:$("nm").value,tel:$("ph").value,total:total(),pay,pv:$("fp").value,ponto:k.n+" ("+k.t+")",s:0,t:Date.now(),items:cart.map(x=>({...x,n:P.find(p=>p.id==x.id).n}))};
+ let live=false;if(CONFIG.API){try{live=(await fetch(CONFIG.API+"/orders",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(o)})).ok}catch(_){}}
+ putO(o);cart=[];save();rc();$("tref").value=o.ref;showDone(o,live);setStep(3)}
+function showDone(o,live){const txt=encodeURIComponent(`Olá ISCAM Store! Encomenda ${o.ref}\n${o.items.map(i=>`${i.q}x ${i.n} (${i.c}, ${i.s})`).join("\n")}\nTotal: ${mt(o.total)}\nLevantamento: ${o.ponto}`);
+ $("s3").innerHTML=`<div class="ref"><small>Referência</small><b>${o.ref}<button class="cp" onclick="cp('${o.ref}')">Copiar</button></b><small>Entidade</small><b style="font-size:16px">${CONFIG.ENTIDADE}<button class="cp" onclick="cp('${CONFIG.ENTIDADE}')">Copiar</button></b><small>Valor</small><b>${mt(o.total)}</b></div>
+ <b>Como pagar (${o.pay})</b><ol class="how">${HOWTO[o.pay].map(x=>`<li>${x}</li>`).join("")}</ol>
+ <p style="font-size:13px;line-height:1.6">📍 <b>Levantamento:</b> ${o.ponto}, ${o.pv}.<br>📲 Notificação para <b>${o.tel}</b>: ${live?"enviada por SMS/WhatsApp.":"será enviada quando o pagamento for confirmado."}</p>
+ <a class="btn gold" style="width:100%;margin-bottom:8px" target="_blank" rel="noopener" href="https://wa.me/${CONFIG.WHATSAPP}?text=${txt}">Enviar pedido por WhatsApp</a>
+ <button class="btn out" style="width:100%;margin-bottom:8px" onclick="go('loja','estado');closeCart()">Acompanhar encomenda</button>
+ ${CONFIG.ONLINE_PAYMENTS_LIVE?"":`<div class="note"><b>Modo piloto:</b> pagamentos digitais ainda não activos; a tesouraria confirma com base na referência. Nada é cobrado nesta página.<br><button class="btn out" style="margin-top:8px;padding:8px 12px" onclick="simPay('${o.ref}')">Simular pagamento (demonstração)</button></div>`}`}
+function cp(t){navigator.clipboard&&navigator.clipboard.writeText(t);toast("Copiado: "+t)}
+function simPay(r){const o=orders()[r];o.s=1;putO(o);toast(`📲 SMS (simulação) para ${o.tel}: ISCAM Store — pagamento da encomenda ${r} confirmado. Levante em: ${o.ponto}.`,5000)}
+async function track(){const r=$("tref").value.trim().toUpperCase();let o=orders()[r];if(CONFIG.API){try{const x=await fetch(CONFIG.API+"/orders/"+r);if(x.ok)o=await x.json()}catch(_){}}
+ $("tr").innerHTML=o?`<div><b>${o.ref}</b> · ${mt(o.total)} · ${o.ponto}</div><div class="bar">${STAT.map((_,i)=>`<span class="${i<=o.s?"d":""}"></span>`).join("")}</div><b>${STAT[o.s]}</b><div style="font-size:12px;opacity:.85;margin-top:6px">${o.items.map(i=>i.q+"× "+i.n).join(" · ")}</div>`:`<p style="margin-top:12px">Referência não encontrada. Confirme o formato ISC-AAMMDD-XXXX-X.</p>`}
+/* loja física (ilustração clicável) */
+function it(t,c,x,y,s,id){return`<g style="cursor:pointer" onclick="openM(${id})"><title>${P.find(p=>p.id==id).n}</title><svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 200 200">${ART[t](HEX[c]||c)}</svg></g>`}
+function storeSVG(){let s=`<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c99a62"/><stop offset="1" stop-color="#a97a46"/></linearGradient></defs>
+<rect width="1000" height="520" fill="#f4eeea"/><rect width="1000" height="60" fill="#fff"/>${[100,300,500,700,900].map(x=>`<circle cx="${x}" cy="46" r="7" fill="#e3c77b"/><path d="M${x} 53 L${x-30} 120 H${x+30}Z" fill="#fff6d8" opacity=".35"/>`).join("")}
+<rect y="330" width="1000" height="190" fill="url(#fl)"/>${Array.from({length:12},(_,i)=>`<path d="M0 ${340+i*16} H1000" stroke="#0001"/>`).join("")}
+<rect x="330" y="78" width="340" height="86" rx="12" fill="#741817"/><circle cx="392" cy="121" r="34" fill="#fff"/><image href="${LOGO}" x="362" y="93" width="60" height="56" preserveAspectRatio="xMidYMid meet"/><text x="440" y="116" font-family="Poppins,Arial" font-weight="800" font-size="30" fill="#fff">ISCAM STORE</text><text x="441" y="144" font-family="Poppins,Arial" font-weight="600" font-size="13" fill="#e3c77b" letter-spacing="3">LOJA OFICIAL · 20 ANOS</text>
+<rect x="20" y="186" width="260" height="8" fill="#6b5a52"/>${it("hood","Bordô",16,128,100,3)}${it("hood","Branco",104,128,100,3)}${it("jacket","Preto",192,128,100,5)}
+<rect x="720" y="186" width="260" height="8" fill="#6b5a52"/>${it("hood","Bordô",716,128,100,3)}${it("polo","Branco",804,128,100,1)}${it("hood","Preto",892,128,100,3)}
+<rect x="310" y="214" width="380" height="8" fill="#6b5a52"/><rect x="310" y="284" width="380" height="8" fill="#6b5a52"/>
+${it("cap","Bordô",318,154,64,8)}${it("mug","Branco",392,154,64,14)}${it("bottle","Bordô",466,152,66,15)}${it("book","Bordô",540,152,66,16)}${it("tote","Cru",614,152,66,9)}
+${it("mug","Bordô",318,224,64,34)}${it("pad","Bordô",392,224,64,18)}${it("pen","Bordô",466,224,64,19)}${it("pin","Dourado",540,224,64,27)}${it("badge","Bordô",614,224,64,24)}
+<circle cx="120" cy="300" r="16" fill="#3a2a25"/><rect x="116" y="316" width="8" height="30" fill="#777"/>${it("jacket","Bordô",52,262,136,5)}
+<rect x="40" y="380" width="250" height="16" rx="3" fill="#e9dccd"/><rect x="52" y="396" width="8" height="70" fill="#b89a70"/><rect x="270" y="396" width="8" height="70" fill="#b89a70"/>${it("tee","Branco",58,322,92,2)}${it("tee","Bordô",126,322,92,2)}${it("polo","Preto",190,322,92,1)}
+<rect x="380" y="400" width="250" height="16" rx="3" fill="#e9dccd"/><rect x="392" y="416" width="8" height="70" fill="#b89a70"/><rect x="610" y="416" width="8" height="70" fill="#b89a70"/>${it("hood","Preto",390,338,96,3)}${it("polo","Bordô",470,338,96,1)}${it("tee","Branco",546,338,96,33)}
+<rect x="720" y="380" width="250" height="16" rx="3" fill="#e9dccd"/><rect x="732" y="396" width="8" height="70" fill="#b89a70"/><rect x="950" y="396" width="8" height="70" fill="#b89a70"/>${it("bag","Preto",724,322,92,10)}${it("tote","Bordô",800,326,88,9)}${it("umb","Bordô",880,324,90,13)}
+<rect x="20" y="470" width="120" height="34" rx="8" fill="#741817"/><text x="80" y="492" text-anchor="middle" font-family="Poppins,Arial" font-weight="700" font-size="13" fill="#fff">BALCÃO · PAGAR</text></svg>`;return s}
+/* arranque */
+$("store").innerHTML=storeSVG();rtb();draw();feat();rc();$("nprod").textContent=P.length;
 document.addEventListener("keydown",e=>{if(e.key=="Escape"){closeM();closeCart()}});
-draw();rc();
+go(({"#sobre":1,"#ensino":1,"#investigacao":1,"#contactos":1,"#loja":1,"#inicio":1})[location.hash]?location.hash.slice(1):"inicio");
 </script>
 </body>
 </html>
