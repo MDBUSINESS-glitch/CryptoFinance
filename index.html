@@ -156,6 +156,8 @@ nav.m a:hover{background:#fff;color:var(--w)}nav.m a.on{background:var(--w);colo
 nav.m a.shop{background:linear-gradient(135deg,#c99a2e,#e8cf86);color:#2a1a05;font-weight:700}nav.m a.shop.on,nav.m a.shop:hover{background:linear-gradient(135deg,#b88a22,#d9bd6a);color:#2a1a05}
 .ha{gap:8px!important}.ha .pill{position:relative;width:44px;height:44px;padding:0;display:grid;place-items:center;border-radius:50%;background:#fff;transition:.25s}.ha .pill:hover{background:var(--w);color:#fff;transform:translateY(-2px)}.ha .cnt{position:absolute;top:-3px;right:-3px;margin:0;min-width:20px;text-align:center;border:2px solid #fff}
 .gs{max-width:230px}.tb{top:92px}
+.hi .b20{width:66px;height:58px;padding:0;font-size:0;border-radius:10px;background:var(--l20) center/contain no-repeat #fff;box-shadow:0 0 0 1px #f0e2de}
+@media(max-width:1180px){.hi .b20{display:block}}@media(max-width:620px){.hi .b20{display:none}}
 @media(max-width:1180px){.bt small,.b20,.gs{display:none}}
 @media(max-width:900px){nav.m{border-radius:20px;top:calc(100% + 8px);left:0;right:0}.hi{padding:8px 10px 8px 12px!important}}
 </style>
@@ -167,7 +169,7 @@ nav.m a.shop{background:linear-gradient(135deg,#c99a2e,#e8cf86);color:#2a1a05;fo
 </defs></svg>
 <div class="mq"><div><span>20 ANOS · O FUTURO COM EXCELÊNCIA</span><span>★ LOJA OFICIAL ISCAM</span><span>PAGUE COM REFERÊNCIA · LEVANTE PERTO DE SI</span><span>20 ANOS · O FUTURO COM EXCELÊNCIA</span><span>★ LOJA OFICIAL ISCAM</span><span>PAGUE COM REFERÊNCIA · LEVANTE PERTO DE SI</span><span>20 ANOS · O FUTURO COM EXCELÊNCIA</span><span>★ LOJA OFICIAL ISCAM</span><span>PAGUE COM REFERÊNCIA · LEVANTE PERTO DE SI</span><span>20 ANOS · O FUTURO COM EXCELÊNCIA</span><span>★ LOJA OFICIAL ISCAM</span><span>PAGUE COM REFERÊNCIA · LEVANTE PERTO DE SI</span><span>20 ANOS · O FUTURO COM EXCELÊNCIA</span><span>★ LOJA OFICIAL ISCAM</span><span>PAGUE COM REFERÊNCIA · LEVANTE PERTO DE SI</span><span>20 ANOS · O FUTURO COM EXCELÊNCIA</span><span>★ LOJA OFICIAL ISCAM</span><span>PAGUE COM REFERÊNCIA · LEVANTE PERTO DE SI</span><span>20 ANOS · O FUTURO COM EXCELÊNCIA</span><span>★ LOJA OFICIAL ISCAM</span><span>PAGUE COM REFERÊNCIA · LEVANTE PERTO DE SI</span><span>20 ANOS · O FUTURO COM EXCELÊNCIA</span><span>★ LOJA OFICIAL ISCAM</span><span>PAGUE COM REFERÊNCIA · LEVANTE PERTO DE SI</span></div></div>
 <header class="site"><div class="hi">
- <a class="brand" onclick="go('inicio')"><svg class="lgo" viewBox="0 0 416 252" role="img" aria-label="ISCAM"><use href="#mk" width="416" height="252"/></svg><div class="bt" title="Instituto Superior de Contabilidade e Auditoria de Moçambique"><b>ISCAM</b><small>Contabilidade e Auditoria<br>de Moçambique</small></div><span class="b20">20 ANOS</span></a>
+ <a class="brand" onclick="go('inicio')"><svg class="lgo" viewBox="0 0 416 252" role="img" aria-label="ISCAM"><use href="#mk" width="416" height="252"/></svg><div class="bt" title="Instituto Superior de Contabilidade e Auditoria de Moçambique"><b>ISCAM</b><small>Contabilidade e Auditoria<br>de Moçambique</small></div><span class="b20" role="img" aria-label="20 anos — O Futuro com Excelência"></span></a>
  <nav class="m" id="nav"><a data-p="inicio" onclick="go('inicio')">Início</a><a data-p="sobre" onclick="go('sobre')">Sobre</a><a data-p="ensino" onclick="go('ensino')">Ensino</a><a data-p="investigacao" onclick="go('investigacao')">Investigação</a><a data-p="contactos" onclick="go('contactos')">Contactos</a><a class="shop" data-p="loja" onclick="go('loja')"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 016 0"/></svg>Loja</a></nav>
  <div class="gs"><input id="gs" placeholder="Pesquisar na loja… (polo, caneca)" oninput="gsug()" onkeydown="if(event.key=='Enter')gsr()" autocomplete="off"><div id="gsl"></div></div><div class="ha"><button class="pill" onclick="go('loja','catalogo');$('onlyw').checked=true;draw()" aria-label="Favoritos"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.4-9-9.2C1.8 7 4.6 4 7.6 4c1.8 0 3.3 1 4.4 2.6C13.1 5 14.600 4 16.400 4 19.400 4 22.200 7 21 10.800 19 15.600 12 20 12 20z"/></svg><span class="cnt" id="wcnt">0</span></button><button class="pill" onclick="openCart()"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11h10.200L20 8H6.200"/><circle cx="9" cy="19.500" r="1.400"/><circle cx="17" cy="19.500" r="1.400"/></svg><span class="cnt" id="cnt">0</span></button><button class="burger" onclick="nav.classList.toggle('o')" aria-label="Menu">☰</button></div>
 </div></header>
@@ -222,7 +224,7 @@ nav.m a.shop{background:linear-gradient(135deg,#c99a2e,#e8cf86);color:#2a1a05;fo
 <section class="hero s"><div class="big20" aria-hidden="true">20<small>ANOS</small></div><div class="hin"><div><p class="crumb">ISCAM › Contactos</p><span class="eye">Fale connosco</span><h1>Contactos</h1><p class="s">Estamos em Maputo. Visite-nos, ligue ou escreva.</p></div><div class="seal"><div class="lgo20" role="img" aria-label="ISCAM 20 anos — O Futuro com Excelência"></div></div></div></section>
 <section class="sec"><div class="lst"><div class="li"><b>📍 Morada</b><small>Rua John Issa Nº 93/Rc, Maputo, Moçambique</small></div><div class="li"><b>📞 Telefone</b><small><a href="tel:+25821328657">+258 21 32 86 57</a></small></div><div class="li"><b>✉️ Email</b><small><a href="mailto:info@iscam.ac.mz">info@iscam.ac.mz</a></small></div><div class="li"><b>🛍 Loja ISCAM</b><small>Loja física nas instalações do ISCAM · <a onclick="go('loja','fisica')" style="cursor:pointer;color:var(--w)">ver loja</a></small></div></div>
  <div class="row" style="margin-top:18px"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=ISCAM+Rua+John+Issa+93+Maputo">📍 Abrir no mapa</a><a class="btn out" href="https://wa.me/25821328657" target="_blank" rel="noopener">WhatsApp</a></div><div class="ph" style="margin-top:22px"><span>Rua John Issa Nº 93 · Maputo</span></div>
- <form class="txt" style="margin-top:28px;max-width:560px" onsubmit="event.preventDefault();location.href='mailto:info@iscam.ac.mz?subject='+encodeURIComponent('Contacto via site — '+nm2.value)+'&body='+encodeURIComponent(ms.value)"><div class="fl"><label>Nome</label><input class="in" id="nm2" required style="width:100%;border-radius:10px"></div><div class="fl"><label>Mensagem</label><textarea class="in" id="ms" rows="4" required style="width:100%;border-radius:10px"></textarea></div><button class="btn" type="submit">Enviar mensagem</button></form></section>
+ <form class="txt" style="margin-top:28px;max-width:560px" onsubmit="event.preventDefault();try{var a=document.createElement('a');a.href='mailto:info@iscam.ac.mz?subject='+encodeURIComponent('Contacto via site — '+nm2.value)+'&body='+encodeURIComponent(ms.value);a.click()}catch(x){toast('Escreva para info@iscam.ac.mz')}"><div class="fl"><label>Nome</label><input class="in" id="nm2" required style="width:100%;border-radius:10px"></div><div class="fl"><label>Mensagem</label><textarea class="in" id="ms" rows="4" required style="width:100%;border-radius:10px"></textarea></div><button class="btn" type="submit">Enviar mensagem</button></form></section>
 </main>
 
 <!-- LOJA -->
@@ -300,6 +302,11 @@ nav.m a.shop{background:linear-gradient(135deg,#c99a2e,#e8cf86);color:#2a1a05;fo
 </aside>
 <div class="toast" id="toast"></div>
 
+<script>
+window.addEventListener("error",function(e){if(/security|insecure/i.test((e.message||"")+(e.error&&e.error.name||""))){e.preventDefault();return true}});
+window.addEventListener("unhandledrejection",function(e){e.preventDefault()});
+var LS=(function(){try{var t=window["local"+"Storage"];t.setItem("_t","1");t.removeItem("_t");return t}catch(e){var m={};return{getItem:function(k){return k in m?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]}}}})();
+</script>
 <script>
 /* ===== CONFIGURAÇÃO (a preencher pela DTIC) ===== */
 const CONFIG={API:"",ENTIDADE:"A CONFIRMAR",WHATSAPP:"25821328657",ONLINE_PAYMENTS_LIVE:false};
@@ -391,11 +398,11 @@ const PK=[{id:"campus",pv:"Maputo Cidade",n:"ISCAM — Loja física (Rua John Is
 PROV.forEach((v,i)=>PK.push({id:"s"+i,pv:v,n:"Serigrafia parceira — a designar",t:"SERIGRAFIA"},{id:"g"+i,pv:v,n:"Gráfica parceira — a designar",t:"GRÁFICA"}));
 const $=i=>document.getElementById(i),mt=n=>n.toLocaleString("pt-PT")+" MT",nz=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 let act="Todas",cur=null,cc="",cart=[],step=1;const sel={};
-try{cart=JSON.parse(localStorage.getItem("iscam_cart")||"[]")}catch(e){}
-const save=()=>{try{localStorage.setItem("iscam_cart",JSON.stringify(cart))}catch(e){}};
+try{cart=JSON.parse(LS.getItem("iscam_cart")||"[]")}catch(e){}
+const save=()=>{try{LS.setItem("iscam_cart",JSON.stringify(cart))}catch(e){}};
 function toast(t,ms){const e=$("toast");e.textContent=t;e.classList.add("s");setTimeout(()=>e.classList.remove("s"),ms||2600)}
 /* navegação */
-function go(p,sub){document.querySelectorAll(".pg").forEach(s=>s.classList.toggle("on",s.id=="p-"+p));document.querySelectorAll("nav.m a").forEach(a=>a.classList.toggle("on",a.dataset.p==p));$("nav").classList.remove("o");closeM();closeCart();history.replaceState(null,"","#"+p);sub?setTimeout(()=>sc(sub),60):window.scrollTo(0,0)}
+function go(p,sub){document.querySelectorAll(".pg").forEach(s=>s.classList.toggle("on",s.id=="p-"+p));document.querySelectorAll("nav.m a").forEach(a=>a.classList.toggle("on",a.dataset.p==p));$("nav").classList.remove("o");closeM();closeCart();try{history.replaceState(null,"","#"+p)}catch(e){}sub?setTimeout(()=>sc(sub),60):window.scrollTo(0,0)}
 function sc(id){if(!$("p-loja").classList.contains("on"))go("loja",id);else $(id).scrollIntoView({behavior:"smooth"})}
 function setF(c){act=c;draw();rtb()}
 function rtb(){$("tb").innerHTML=CATS.map(c=>`<button class="f ${c==act?"on":""}" onclick="setF('${c}')">${c}</button>`).join("")}
@@ -427,8 +434,8 @@ function fillPk(){$("fk").innerHTML=PK.filter(k=>k.pv==$("fp").value).map(k=>`<o
 $("pv").innerHTML=$("fp").innerHTML=PROV.map(v=>`<option>${v}</option>`).join("");drawPk();fillPk();
 /* encomendas e pagamento */
 function mkref(){const d=new Date(),y=String(d.getFullYear()).slice(2)+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0"),r=String(Math.floor(Math.random()*9000)+1000);let s=0;(y+r).split("").forEach((c,i)=>s+=(+c)*(i%2?3:1));return`ISC-${y}-${r}-${(10-s%10)%10}`}
-const orders=()=>{try{return JSON.parse(localStorage.getItem("iscam_orders")||"{}")}catch(e){return{}}};
-const putO=o=>{const a=orders();a[o.ref]=o;try{localStorage.setItem("iscam_orders",JSON.stringify(a))}catch(_){}};
+const orders=()=>{try{return JSON.parse(LS.getItem("iscam_orders")||"{}")}catch(e){return{}}};
+const putO=o=>{const a=orders();a[o.ref]=o;try{LS.setItem("iscam_orders",JSON.stringify(a))}catch(_){}};
 const STAT=["Referência gerada — a aguardar pagamento","Pagamento confirmado","Em preparação","Pronto para levantamento","Levantado"];
 const HOWTO={"M-Pesa":["Abra o M-Pesa e escolha o pagamento por entidade/referência.","Introduza a entidade, a referência e o valor indicados.","Confirme com o seu PIN. Receberá a notificação."],"e-Mola":["Abra o e-Mola e escolha o pagamento por entidade/referência.","Introduza a entidade, a referência e o valor indicados.","Confirme com o seu PIN. Receberá a notificação."],"Transferência bancária":["Transfira o valor para a conta indicada pela tesouraria.","Use a referência como descritivo.","Receberá a notificação quando for reconciliado."],"No levantamento":["Dirija-se ao ponto escolhido.","Apresente a referência e pague no balcão.","Levante o artigo na hora."]};
 async function order(e){e.preventDefault();if(!cart.length)return;const k=PK.find(x=>x.id==$("fk").value),pay=document.querySelector("[name=pay]:checked").value,
@@ -442,7 +449,7 @@ function showDone(o,live){const txt=encodeURIComponent(`Olá ISCAM Store! Encome
  <a class="btn gold" style="width:100%;margin-bottom:8px" target="_blank" rel="noopener" href="https://wa.me/${CONFIG.WHATSAPP}?text=${txt}">Enviar pedido por WhatsApp</a>
  <button class="btn out" style="width:100%;margin-bottom:8px" onclick="go('loja','estado');closeCart()">Acompanhar encomenda</button>
  ${CONFIG.ONLINE_PAYMENTS_LIVE?"":`<div class="note"><b>Modo piloto:</b> pagamentos digitais ainda não activos; a tesouraria confirma com base na referência. Nada é cobrado nesta página.<br><button class="btn out" style="margin-top:8px;padding:8px 12px" onclick="simPay('${o.ref}')">Simular pagamento (demonstração)</button></div>`}`}
-function cp(t){navigator.clipboard&&navigator.clipboard.writeText(t);toast("Copiado: "+t)}
+function cp(t){try{navigator.clipboard&&navigator.clipboard.writeText(t).catch(function(){})}catch(e){}toast("Copiado: "+t)}
 function simPay(r){const o=orders()[r];o.s=1;putO(o);toast(`📲 SMS (simulação) para ${o.tel}: ISCAM Store — pagamento da encomenda ${r} confirmado. Levante em: ${o.ponto}.`,5000)}
 async function track(){const r=$("tref").value.trim().toUpperCase();let o=orders()[r];if(CONFIG.API){try{const x=await fetch(CONFIG.API+"/orders/"+r);if(x.ok)o=await x.json()}catch(_){}}
  $("tr").innerHTML=o?`<div><b>${o.ref}</b> · ${mt(o.total)} · ${o.ponto}</div><div class="bar">${STAT.map((_,i)=>`<span class="${i<=o.s?"d":""}"></span>`).join("")}</div><b>${STAT[o.s]}</b><div style="font-size:12px;opacity:.85;margin-top:6px">${o.items.map(i=>i.q+"× "+i.n).join(" · ")}</div>`:`<p style="margin-top:12px">Referência não encontrada. Confirme o formato ISC-AAMMDD-XXXX-X.</p>`}
@@ -454,8 +461,8 @@ let b=`<svg class="l2" ${o}><rect x="40" y="215" width="330" height="9" fill="#d
 let c=`<svg class="l3" ${o}><rect x="300" y="410" width="330" height="14" rx="3" fill="#e9dccd"/><rect x="316" y="424" width="10" height="110" fill="#8f8680"/><rect x="604" y="424" width="10" height="110" fill="#8f8680"/>${[0,1,2,3].map(i=>`<rect x="330" y="${394-i*13}" width="86" height="12" rx="2" fill="${i%2?"#fff":"#7a1a20"}"/><rect x="430" y="${394-i*13}" width="86" height="12" rx="2" fill="${["#c99a2e","#1c1c1c","#c99a2e","#1c1c1c"][i]}"/>`).join("")}`+it("cap","Branco",545,334,80,8)+it("bottle","Preto",612,342,60,15)+`<rect x="157" y="320" width="6" height="170" fill="#777"/><ellipse cx="160" cy="492" rx="50" ry="9" fill="#0003"/><circle cx="160" cy="222" r="22" fill="#d7cfc8"/>`+it("polo","Bordô",85,229,150,1)+`<rect x="817" y="320" width="6" height="80" fill="#777"/><circle cx="820" cy="196" r="22" fill="#d7cfc8"/>`+it("hood","Preto",745,203,150,3)+`<rect x="30" y="446" width="250" height="62" rx="10" fill="#f1ece6"/><rect x="50" y="454" width="210" height="24" rx="4" fill="#c99a2e"/><text x="155" y="471" text-anchor="middle" font-family="Poppins,Arial" font-weight="700" font-size="12" fill="#3a2a05" letter-spacing="1.5">ISCAM STORE · 20 ANOS</text>`+it("tee","Bordô",40,372,72,2)+it("hood","Bordô",108,370,78,3)+it("tee","Branco",186,372,72,33)+`<rect x="680" y="420" width="270" height="5" fill="#8f8680"/><rect x="684" y="420" width="5" height="110" fill="#8f8680"/><rect x="944" y="420" width="5" height="110" fill="#8f8680"/>`+it("tee","Bordô",688,420,64,2)+it("tee","Branco",742,420,64,2)+it("polo","Mostarda",796,420,64,1)+it("tee","Preto",850,420,64,2)+it("polo","Bordô",902,420,64,1)+sg("MATERIAL ACADÉMICO",70,98,270,"Material académico")+sg("ACESSÓRIOS",720,98,230,"Acessórios")+sg("VESTUÁRIO",360,490,200,"Vestuário")+sg("COLECÇÃO COMEMORATIVA",380,316,240,"Comemorativa")+`</svg>`;
 return`<div class="s3d"><div class="sc" id="sc">${a}${b}${c}</div></div>`}
 /* extras marketplace */
-let wl=[];try{wl=JSON.parse(localStorage.getItem("iscam_wl")||"[]")}catch(e){}
-function tw(id){wl=wl.includes(id)?wl.filter(x=>x!=id):[...wl,id];try{localStorage.setItem("iscam_wl",JSON.stringify(wl))}catch(e){}$("wcnt").textContent=wl.length;draw();feat();h20();toast(wl.includes(id)?"♥ Guardado nos favoritos":"Removido dos favoritos")}
+let wl=[];try{wl=JSON.parse(LS.getItem("iscam_wl")||"[]")}catch(e){}
+function tw(id){wl=wl.includes(id)?wl.filter(x=>x!=id):[...wl,id];try{LS.setItem("iscam_wl",JSON.stringify(wl))}catch(e){}$("wcnt").textContent=wl.length;draw();feat();h20();toast(wl.includes(id)?"♥ Guardado nos favoritos":"Removido dos favoritos")}
 function gv(){const c=cc;if(mvw==1)return svg(cur.t,c,cur.tg,ST[cur.id]).replace('viewBox="0 0 200 200"','viewBox="56 66 88 88"');if(mvw==2)return`<div class="cg">${cur.col.map(x=>`<div>${svg(cur.t,x,cur.tg,ST[cur.id])}<small>${x}</small></div>`).join("")}</div>`;return svg(cur.t,c,cur.tg,ST[cur.id])}
 function fly(el){const r=el.getBoundingClientRect(),t=document.querySelector(".ha .pill:last-child").getBoundingClientRect(),d=document.createElement("i");d.className="fly";d.style.left=r.left+r.width/2+"px";d.style.top=r.top+"px";document.body.appendChild(d);requestAnimationFrame(()=>{d.style.transform=`translate(${t.left-r.left}px,${t.top-r.top}px) scale(.25)`;d.style.opacity=".3"});setTimeout(()=>{d.remove();$("cnt").classList.add("bump");setTimeout(()=>$("cnt").classList.remove("bump"),400)},750)}
 function qa(id,b){const p=P.find(x=>x.id==id),c=sel[id]||p.col[0],s=p.sz?"M":"Único",k=id+c+s,o=cart.find(x=>x.k==k);o?o.q++:cart.push({k,id,c,s,q:1});save();rc();fly(b);toast(p.n+" ("+c+(p.sz?", M":"")+") no carrinho")}
@@ -483,7 +490,7 @@ addEventListener("scroll",()=>document.querySelector("header.site").classList.to
 /* arranque */
 $("store").innerHTML=storeSVG();$("fac").innerHTML=fachada();dept();bn();rail();h20();rtb();draw();feat();rc();$("wcnt").textContent=wl.length;initFx();$("nprod").textContent=P.length;
 document.addEventListener("keydown",e=>{if(e.key=="Escape"){closeM();closeCart()}});
-go(({"#sobre":1,"#ensino":1,"#investigacao":1,"#contactos":1,"#loja":1,"#inicio":1})[location.hash]?location.hash.slice(1):"inicio");
+let H0="";try{H0=location.hash}catch(e){}go(({"#sobre":1,"#ensino":1,"#investigacao":1,"#contactos":1,"#loja":1,"#inicio":1})[H0]?H0.slice(1):"inicio");
 </script>
 </body>
 </html>
